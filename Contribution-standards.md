@@ -8,7 +8,7 @@ The Archivematica documentation is the place where users learn to use the softwa
 
 ## 2. Style
 
-### 2a. Golden rules
+### Golden rules
 
 From the [GNOME Documentation Style Guide V1.6, section 1.2](https://developer.gnome.org/gdp-style-guide/2.32/gdp-style-guide.html#fundamentals-2).
 
@@ -27,15 +27,17 @@ From the [GNOME Documentation Style Guide V1.6, section 1.2](https://developer.g
 **Golden rule 4**
 * Write in a neutral tone. Avoid colloquial language, humour, cultural references, and personal opinion. Keep your writing technical.
 
-### 2b. Tone and content
+### Tone and content
 
-* Avoid jargon and acronyms. The Archivematica documentation does not include a glossary, so be extra mindful about defining domain-specific terminology.
+The Archivematica documentation is a technical manual and should be written with an informal but technical tone. Be particularly mindful of the following things:
+
 * Write accessibly in clear, simple sentences intended for a global audience.
+* Avoid jargon and acronyms. The Archivematica documentation does not include a glossary, so be extra mindful about defining domain-specific terminology.
 * Be consistent. Use the same word or phrase for a concept throughout the documentation.
-* Don't reference future developments or features that don't yet exist.
 * Don't qualify or prejudge actions. Don't write that something is "easy" or "quick" as this is a deterrent if the user is not able to complete the action.
+* Don't reference future development or features that don't yet exist.
 
-### 2c. Formatting, punctuation, and organization
+### Formatting, punctuation, and organization
 
 * Use sentence case for page titles and section headings.
 * Use numbered lists for actions that happen in sequence.
@@ -47,7 +49,7 @@ Preferred, but not required:
 * Use serial (Oxford) commas.
 * Use standard Canadian spelling and punctuation.
 
-### 2c. Images
+### Images
 * Avoid screenshots unless absolutely necessary.
 * Always describe the content of the screenshot so that the content may be understood independently of the image.
 * Provide an alt tag for all images.
@@ -71,9 +73,7 @@ two together.
 Further content comes after a blank line.
 ```
 
-Commit messages should be as detailed as they need to be (and no more).
-
-If a commit makes a small and obvious change, such as fixing a typo, you can include a summary only. Larger commits should contain a message that includes rationale and method for your changes. The commit message is your place to clarify the justification for a change.
+If a commit contains a small and obvious change, such as fixing a typo, you can include a summary only. Larger commits should include a full message that explains both the rationale and method for your changes. The commit message is your place to clarify your justification for a change, and will help both reviewers and future contributors understand why a change was made.
 
 ## 4. 
 
