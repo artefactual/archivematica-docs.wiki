@@ -1,6 +1,6 @@
 Before contributing to the documentation, please read the following pages:
 * [Technical guide to the Archivematica documentation]
-* [Contributing guide]
+* [Contribution standards]
 
 There are two ways to contribute to the Archivematica documentation:
 
