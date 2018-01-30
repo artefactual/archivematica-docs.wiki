@@ -1,6 +1,6 @@
 Before contributing to the documentation, please read the following pages:
 * [Technical guide to the Archivematica documentation]
-* [Contribution standards]
+* [Contribution standards](https://github.com/artefactual/archivematica-docs/wiki/Contribution-standards)
 
 There are two ways to contribute to the Archivematica documentation:
 
