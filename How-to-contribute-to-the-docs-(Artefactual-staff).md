@@ -2,11 +2,17 @@ Before contributing to the documentation, please read the following pages:
 * [Technical guide to the Archivematica documentation]
 * [Contribution standards](https://github.com/artefactual/archivematica-docs/wiki/Contribution-standards)
 
-There are two ways to contribute to the Archivematica documentation:
+You will also need to talk to an Artefactual sysadmin to get read-write permission for the archivematica-docs repo and the gitolite server.
 
-1. **Create an issue** - you notice a problem in the documentation and create an issue that describes it so that someone else can fix it.
+The workflow for Artefactual staff is similar to that of any other user, with some additional permissions granted.
 
-2. **Create a pull request** - you notice a problem in the documentation, create an issue that describes it, make the necessary changes in a docs branch, and submit a pull request for review.
+1. **Create an issue** - create an issue that describes a problem in the documentation so that you or someone else can fix it later.
+
+2. **Create a pull request** - create an issue that describes a problem in the documentation, make the necessary changes in a branch, submit a pull request for review, and then merge your change into the main repository.
+
+3. **Review a pull request** - look at someone else's proposed changes and provide feedback.
+
+4. **Push a small change** - fix a typo, formatting issue, or other small change directly without going through the PR and review process.
 
 Below are general instructions on how to contribute to the documentation.
 
@@ -32,6 +38,6 @@ A good example from the archivematica-docs repository is [issue #57](https://git
 To create an issue:
 
 1. Go to the [issues page](https://github.com/artefactual/archivematica-docs/issues) of the archivematica-docs repository.
-2. 
+2. Click **Create new issue**
 
 # Create a PR
