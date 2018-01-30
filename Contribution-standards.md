@@ -1,12 +1,20 @@
 ## 1. Audience
 
-The Archivematica user community ranges from archivists and librarians to developers and systems administrators. These varied users all rely on the documentation to understand, implement, and maintain their Archivematica systems. Generally, the User Manual in the documentation applies to the former group while the Administrator Manual applies to the latter.
+The Archivematica user community ranges from archivists and librarians to developers and systems administrators. These varied users all rely on the documentation to understand, implement, and maintain their Archivematica systems. Generally speaking, the User Manual applies to the former group while the Administrator Manual applies to the latter.
 
 Assume that the audience has some background knowledge of digital preservation, software development, or software administration. The Archivematica documentation is not an introduction to digital preservation, so do not include general information about digital preservation theories or practices.
 
 The Archivematica documentation is the place where users learn to use the software. Users are not looking for a narrative; they are looking for an answer. Write to answer the user's question, providing clear instructions for use of Archivematica.
 
-## 2. Style
+## 2. Structure
+
+### Manuals
+
+### Pages
+
+### Sections
+
+## 3. Style
 
 ### Golden rules
 
