@@ -2,4 +2,4 @@
 * [Technical details](https://github.com/artefactual/archivematica-docs/wiki/Technical-details)
 * [Contribution standards](https://github.com/artefactual/archivematica-docs/wiki/Contribution-standards)
 * [How to contribute (all users)](https://github.com/artefactual/archivematica-docs/wiki/How-to-contribute-to-the-docs-(all-users))
-* [Contributing guide for Artefactual staff](https://github.com/artefactual/archivematica-docs/wiki/How-to-contribute-to-the-docs-(Artefactual-staff))
+* [Contributing guide for Artefactual staff](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-Artefactual-staff)
