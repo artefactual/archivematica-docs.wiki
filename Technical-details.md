@@ -6,6 +6,8 @@ The Archivematica project uses the [Sphinx Documentation Generator](http://www.s
 
 You can edit the documentation directly on Github and send in a pull request through the user interface. This is ideal for smaller changes. If you have larger changes to suggest, we recommend that you edit the files locally so that you can check the formatting using Sphinx's HTML document generator.
 
+For more information on using the Github UI to propose changes, see the [Contributing guide for community members](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#through-the-github-ui).
+
 ## Editing locally
 
 It's also possible to edit the documentation locally using a text editor on your computer. This is recommended if you have a large change to suggest or you want to include new screenshots, so that you can check the formatting using Sphinx's HTML document generator to inspect the results and look for errors.
