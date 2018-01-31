@@ -6,7 +6,7 @@ There are two ways to contribute to the Archivematica documentation:
 
 1. **Create an issue** - you notice a problem in the documentation and create an issue that describes it so that someone else can fix it.
 
-2. **Create a pull request** - you notice a problem in the documentation, create an issue that describes it, make the necessary changes in a docs branch, and submit a pull request for review.
+2. **Create a pull request** - you notice a problem in the documentation, create an issue that describes it, make the necessary changes in a branch or fork of the documentation, and submit a pull request for review.
 
 Below are general instructions on how to contribute to the documentation.
 
