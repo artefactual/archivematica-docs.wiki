@@ -1,5 +1,5 @@
 Before contributing to the documentation, please read the following pages:
-* [Technical guide to the Archivematica documentation]
+* [Technical details about the Archivematica documentation](https://github.com/artefactual/archivematica-docs/wiki/Technical-details)
 * [Contribution standards](https://github.com/artefactual/archivematica-docs/wiki/Contribution-standards)
 
 You will also need to talk to an Artefactual sysadmin to get read-write permission for the archivematica-docs repo and the gitolite server.
