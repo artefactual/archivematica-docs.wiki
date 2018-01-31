@@ -91,8 +91,6 @@ Further content comes after a blank line.
 
 If a commit contains a small and obvious change, such as fixing a typo, you can include a summary only. Larger commits should include a full message that explains both the rationale and method for your changes. The commit message is your place to clarify your justification for a change, and will help both reviewers and future contributors understand why a change was made.
 
-## 4. 
-
 ## Resource list
 
 This guide relied heavily upon work presented in the following resources:
