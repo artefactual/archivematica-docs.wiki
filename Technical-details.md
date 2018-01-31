@@ -19,3 +19,7 @@ You must first install Sphinx and clone the documentation repository:
 3. Locate the clone link by going to the main page of the repository, clicking on **Clone or download**, and copying the URL. In this case, the URL is `git@github.com:artefactual/archivematica-docs.git`.
 4. Clone the documentation repository: `git clone git@github.com:artefactual/archivematica-docs.git`.
 5. Run `git pull --rebase` to make sure you’re up to date.
+
+For more information on using the Github UI to propose changes, see the Sphinx section of the [Contributing guide for community members](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#using-sphinx-on-your-local-computer).
+
+Artefactual staff should follow instructions in the [Contributing guide for Artefactual staff](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-Artefactual-staff).
