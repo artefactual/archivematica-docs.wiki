@@ -36,7 +36,7 @@ To create an issue:
 
 # Create a PR
 
-## In the Github UI
+## Through the Github UI
 
 To make changes in the Github user interface:
 1. Find the .rst file that you want to edit. If you wanted to edit the [Administrator FAQ](https://www.archivematica.org/en/docs/archivematica-1.7/admin-manual/maintenance/maintenance/#admin-faq), for example, you would navigate to [archivematica-docs/admin-manual/maintenance/maintenance.rst](https://github.com/artefactual/archivematica-docs/blob/1.7/admin-manual/maintenance/maintenance.rst), which contains the FAQ.
@@ -54,4 +54,4 @@ To make changes in the Github user interface:
 
 Once you've created a pull request, Artefactual staff will review it and provide feedback, if needed.
 
-## From your desktop
+## Using Sphinx on your local computer
