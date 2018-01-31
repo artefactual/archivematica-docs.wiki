@@ -7,6 +7,6 @@ This wiki contains instructions on how to contribute to the Archivematica docume
 3. Read through the [style guide](https://github.com/artefactual/archivematica-docs/wiki/Style-guide).
 4. Check the contributor's guide for [community members](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members) or [Artefactual staff](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-Artefactual-staff).
 
-# Thank you
+## Thank you
 
 The Archivematica project benefits immensely from every community contribution. Thank you for dedicating your time to improving the documentation for other users!
