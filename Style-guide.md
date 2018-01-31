@@ -70,7 +70,7 @@ From the [GNOME Documentation Style Guide V1.6, section 1.2](https://developer.g
 
 * Use red-flag admonitions (such as DANGER or WARNING) only when absolutely critical.
 * Use gentler admonitions (such as IMPORTANT or NOTE) sparingly.
-* Aim for no more than one admonition per page to reduce visual clutter.
+* Aim for no more than one admonition per section to reduce visual clutter.
 
 ## 3. Commit messages
 
