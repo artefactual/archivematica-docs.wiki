@@ -1,6 +1,8 @@
 All contributors to the Archivematica project, including Artefactual staff, must sign this [Contributor's Agreement](https://wiki.archivematica.org/images/2/25/Contributor_agreement.txt).
 The Archivematica contributor's agreement is based almost verbatim on the [Apache Foundation](http://apache.org )'s individual [contributor license](http://www.apache.org/licenses/icla.txt).
 
+The Contributor's Agreement can be copied from [here](https://wiki.archivematica.org/images/2/25/Contributor_agreement.txt).
+
 If you have any questions or concerns about the Contributor's Agreement, please email us at agreement@artefactual.com to discuss them.
 
 ### Why do I have to sign a Contributor's Agreement?
