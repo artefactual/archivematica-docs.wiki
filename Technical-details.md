@@ -10,7 +10,7 @@ For more information on using the Github UI to propose changes, see the [Contrib
 
 ## Editing locally
 
-It's also possible to edit the documentation locally using a text editor on your computer. This is recommended if you have a large change to suggest or you want to include new screenshots, so that you can check the formatting using Sphinx's HTML document generator to inspect the results and look for errors.
+It's also possible to edit the documentation locally using a text editor on your computer. This is recommended if you have a large change to suggest or you want to include new screenshots, so that you can use Sphinx's HTML document generator to inspect the results and look for errors.
 
 You must first install Sphinx and clone the documentation repository:
 
