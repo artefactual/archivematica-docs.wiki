@@ -10,12 +10,12 @@ There are two ways to contribute to the Archivematica documentation:
 
 Below are general instructions on how to contribute to the documentation.
 
-# General resources
+## General resources
 
 * [reStructuredText Primer](http://www.sphinx-doc.org/en/stable/rest.html)
 * [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
-# Create an issue
+## Create an issue
 
 If you notice a problem in the documentation, start by filing an issue in the code repository with as much detail about the issue as possible.
 
@@ -34,9 +34,9 @@ To create an issue:
 1. Go to the [issues page](https://github.com/artefactual/archivematica-docs/issues) of the archivematica-docs repository.
 2. 
 
-# Create a PR
+## Create a PR
 
-## Through the Github UI
+### Through the Github UI
 
 To make changes in the Github user interface:
 1. Find the .rst file that you want to edit. If you wanted to edit the [Administrator FAQ](https://www.archivematica.org/en/docs/archivematica-1.7/admin-manual/maintenance/maintenance/#admin-faq), for example, you would navigate to [archivematica-docs/admin-manual/maintenance/maintenance.rst](https://github.com/artefactual/archivematica-docs/blob/1.7/admin-manual/maintenance/maintenance.rst), which contains the FAQ.
@@ -54,4 +54,4 @@ To make changes in the Github user interface:
 
 Once you've created a pull request, Artefactual staff will review it and provide feedback, if needed.
 
-## Using Sphinx on your local computer
+### Using Sphinx on your local computer
