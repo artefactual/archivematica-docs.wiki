@@ -35,3 +35,23 @@ To create an issue:
 2. 
 
 # Create a PR
+
+## In the Github UI
+
+To make changes in the Github user interface:
+1. Find the .rst file that you want to edit. If you wanted to edit the [Administrator FAQ](https://www.archivematica.org/en/docs/archivematica-1.7/admin-manual/maintenance/maintenance/#admin-faq), for example, you would navigate to [archivematica-docs/admin-manual/maintenance/maintenance.rst](https://github.com/artefactual/archivematica-docs/blob/1.7/admin-manual/maintenance/maintenance.rst), which contains the FAQ.
+2. Click on the pencil icon to edit the file. When the editor opens, a blue box at the top of the page will read: 
+> You’re editing a file in a project you don’t have write access to. We’ve created a fork of this project for you to commit your proposed changes to. Submitting a change to this file will write it to a new branch in your fork, so you can send a pull request.
+3. Make your desired changes. Please remember to consult the [style guide](https://github.com/artefactual/archivematica-docs/wiki/Style-guide) before you write.
+4. Include a [commit message](https://github.com/artefactual/archivematica-docs/wiki/Style-guide#3-commit-messages) explaining the rationale behind your changes.
+5. Click on **Propose file change**
+6. You'll be taken to a page where you can compare changes and start a pull request. At the top of the page, ensure that the following information is correct:
+   * Base fork: artefactual/archivematica-docs
+   * Base: Branch of the documentation that you want to edit (e.g. 1.7).
+   * Head fork: your-username/archivematica-docs
+   * Compare: The branch place you made your edits. Often this is given a default name like *patch-1*.
+7. Click on **Create pull request** to submit your changes.
+
+Once you've created a pull request, Artefactual staff will review it and provide feedback, if needed.
+
+## From your desktop
