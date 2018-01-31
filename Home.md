@@ -4,7 +4,7 @@ This wiki contains instructions on how to contribute to the Archivematica docume
 
 # Before you contribute
 
-1. Review and sign a [Contributor's agreement](https://github.com/artefactual/archivematica-docs/wiki/Contributor's-agreement).
+1. Review and sign a [contributor's agreement](https://github.com/artefactual/archivematica-docs/wiki/Contributor's-agreement).
 2. Get your documentation-writing environment set up by following the instructions in the [technical guide](https://github.com/artefactual/archivematica-docs/wiki/Technical-details).
 3. Read through the [style guide](https://github.com/artefactual/archivematica-docs/wiki/Style-guide).
 4. Check the contributor's guide for [community members](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members) or [Artefactual staff](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-Artefactual-staff).
