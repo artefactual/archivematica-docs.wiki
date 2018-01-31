@@ -50,7 +50,7 @@ From the [GNOME Documentation Style Guide V1.6, section 1.2](https://developer.g
 * Use numbered lists for actions that happen in sequence.
 * Use bulleted lists for most other lists.
 * Truncate lines after 80 characters.
-* Put UI elements in bold.
+* Put UI elements in bold. If you're telling a user to click on the Start Transfer button, for example, the instruction should be "Click on *Start Transfer*."
 * Use serial (Oxford) commas (preferred).
 * Use standard Canadian spelling and punctuation (preferred).
 
