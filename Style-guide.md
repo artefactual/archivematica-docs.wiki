@@ -39,7 +39,7 @@ From the [GNOME Documentation Style Guide V1.6, section 1.2](https://developer.g
 
 * Write accessibly in clear, simple sentences intended for a global audience.
 * Write from a second-person point of view. Use "you" and "your", not "my", "our", or "their".
-* Avoid jargon and acronyms. The Archivematica documentation does not include or link to a glossary, so define domain-specific terminology.
+* Avoid jargon and acronyms, if you can. Spell out acronyms at least once per page.
 * Be consistent. Use the same consistently-formatted word or phrase for a concept throughout the documentation.
 * Don't qualify or prejudge actions. Don't write that something is "easy" or "quick" as this is a deterrent if the user is not able to complete the action.
 * Don't reference future development or features that don't yet exist.
