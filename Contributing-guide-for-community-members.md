@@ -32,7 +32,8 @@ A good example from the archivematica-docs repository is [issue #57](https://git
 To create an issue:
 
 1. Go to the [issues page](https://github.com/artefactual/archivematica-docs/issues) of the archivematica-docs repository.
-2. 
+
+TODO
 
 ## Create a PR
 
@@ -55,3 +56,5 @@ To make changes in the Github user interface:
 Once you've created a pull request, Artefactual staff will review it and provide feedback, if needed.
 
 ### Using Sphinx on your local computer
+
+TODO
