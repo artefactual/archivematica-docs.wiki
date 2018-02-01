@@ -27,9 +27,11 @@ Chapters do not need to be linked to any toctrees or indexes.
 
 ### Pages
 
-Each chapter contains one or more 
+TODO
 
 ### Sections
+
+TODO
 
 ## 2. Audience
 
