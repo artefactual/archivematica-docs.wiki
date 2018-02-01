@@ -2,7 +2,32 @@
 
 ### Manuals
 
+The Archivematica documentation consists of three manuals:
+
+* [Getting started](https://www.archivematica.org/en/docs/archivematica-1.7/#getting-started)
+* [Administrator manual](https://www.archivematica.org/en/docs/archivematica-1.7/#administrator-manual)
+* [User manual](https://www.archivematica.org/en/docs/archivematica-1.7/#user-manual).
+
+These manuals correspond to three top-level directories in the [documentation repository](https://github.com/artefactual/archivematica-docs): getting-started, admin-manual, and user-manual.
+
+The manuals are meant to be stable. Changes at this level may also require layout changes to the documentation website. New top-level directories are not added unless there is consensus amongst Artefactual staff to make a major change.
+
+### Chapters
+
+Each manual contains chapters, which are represented in the repository as subdirectories within the manual. For example, the [User manual](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual) has a chapter called [transfer](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual/transfer). Within transfer are individual reST files, as well as a directory of images that are referenced in the reST files.
+
+Chapters generally correspond to tabs in the interface (such as transfer and ingest) or topics that are in some way greater than the interface (such as metadata or translations). Be judicious about adding a new chapter. Most new features occur within an already-defined workflow. Here are two reasons that you might add a new chapter:
+
+* A new tab is added to the Archivematica dashboard. For example, when the Appraisal tab was introduced in Archivematica 1.6, a chapter titled [appraisal](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual/appraisal) was added to the User manual as a place to record appraisal workflow instructions.
+* A feature is introduced that has implications outside of the user interface. For example, when internationalization hooks were added to the code, a chapter titled [translations](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual/translations) was added to the User Manual as a place to put translation instructions.
+
+Though somewhat less strictly enforced than the creation of a new manual, new chapters should only be created if there is consensus with Artefactual staff. We suggest [filing an issue](https://github.com/artefactual/archivematica-docs/issues) for discussion before you make a chapter-level change.
+
+Chapters do not need to be linked to any toctrees or indexes.
+
 ### Pages
+
+Each chapter contains one or more 
 
 ### Sections
 
