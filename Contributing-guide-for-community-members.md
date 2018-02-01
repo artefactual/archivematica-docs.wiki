@@ -32,8 +32,7 @@ A good example from the archivematica-docs repository is [issue #57](https://git
 To create an issue:
 
 1. Go to the [issues page](https://github.com/artefactual/archivematica-docs/issues) of the archivematica-docs repository.
-
-TODO
+2. Click **New issue**
 
 ## Create a PR
 
