@@ -101,7 +101,7 @@ From the [GNOME Documentation Style Guide V1.6, section 1.2](https://developer.g
 
 ## 3. Commit messages
 
-Commits have two descriptive components: the summary and the message. The summary is the first 72 characters, while anything beyond 72 characters will be in the message. Here is a model of a commit message:
+Commits have two descriptive components: the summary and the message. The summary should be the first 50 characters. Because the summary is a title it should not have a full-stop at the end of its line. A blank line is then left between that and the message which will consist of lines of up to 72 characters. Here is a model of a commit message:
 
 ```
 Capitalized, short (50 chars or less) summary
