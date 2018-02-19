@@ -6,7 +6,7 @@ The Archivematica documentation consists of three manuals:
 
 * [Getting started](https://www.archivematica.org/en/docs/archivematica-1.7/#getting-started)
 * [Administrator manual](https://www.archivematica.org/en/docs/archivematica-1.7/#administrator-manual)
-* [User manual](https://www.archivematica.org/en/docs/archivematica-1.7/#user-manual).
+* [User manual](https://www.archivematica.org/en/docs/archivematica-1.7/#user-manual)
 
 These manuals correspond to three top-level directories in the [documentation repository](https://github.com/artefactual/archivematica-docs): getting-started, admin-manual, and user-manual.
 
