@@ -78,8 +78,8 @@ From the [GNOME Documentation Style Guide V1.6, section 1.2](https://developer.g
 * Use bulleted lists for most other lists.
 * Truncate lines after 80 characters.
 * Put UI elements in bold. If you're telling a user to click on the Start Transfer button, for example, the instruction should be "Click on **Start Transfer**."
-* Use serial (Oxford) commas (preferred).
-* Use standard Canadian spelling and punctuation (preferred).
+* Use serial (Oxford) commas (preferred, not enforced).
+* Use standard Canadian spelling and punctuation (preferred, not enforced).
 
 ### Images
 
@@ -118,8 +118,7 @@ Further content comes after a blank line.
 
 If a commit contains a small and obvious change, such as fixing a typo, you can include a summary only. Larger commits should include a full message that explains both the rationale and method for your changes. The commit message is your place to clarify your justification for a change, and will help both reviewers and future contributors understand why a change was made.
 
-## Resource list
-
+## Sources
 This guide relied heavily upon work presented in the following resources:
 
 * http://www.writethedocs.org/guide/writing/style-guides/
