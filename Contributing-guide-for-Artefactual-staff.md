@@ -59,7 +59,8 @@ Major changes are things like documenting a new feature, adding or reorganizing 
 
 1. Create your local branch:
 * Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
-* `git checkout -b dev/whatever` will create a new local branch, the name should reflect an identified problem (if it relates to an issue, call it something like dev/issue-43-fix-mcp-links).
+* Create a new local branch with `git checkout -b dev/whatever`, where dev/whatever is the name of the local branch.
+  * Generally, we start branch names with `dev/` to indicate that this is a development branch - that is, a  branch where work is being done. The name should reflect an identified problem. If it relates to an issue, reflect the issue number by calling it something like dev/issue-43-fix-mcp-links.
 
 2. Set the upstream branch:
 * See all upstream branches with `git ls-remote`.
