@@ -38,9 +38,11 @@ A good example from the archivematica-docs repository is [issue #57](https://git
 To create an issue:
 
 1. Go to the [issues page](https://github.com/artefactual/archivematica-docs/issues) of the archivematica-docs repository.
-2. Click **New issue**
+2. Click **New issue**.
 
 # Make a minor change
+
+Minor changes fix things like typos, formatting, or clarity. Generally speaking, there's no need for someone else to review these changes, and it's not necessary to create an accompanying Github issue.
 
 1. To see all branches, use `git branch -a`. Check out the branch you want to work on with `git checkout <branch>`, i.e. `git checkout 1.7`.
 2. Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
@@ -49,8 +51,11 @@ To create an issue:
 5. Add a short commit message with `git commit -m “My message here.”`.
 6. Push the changes directly to the repository with `git push`.
 
+Changes should appear on the documentation website within a few hours.
 
 # Make a major change
+
+Major changes are things like documenting a new feature, adding or reorganizing a page, or substantially changing existing content. The review process ensures that someone else verifies the documentation before it is published. It's good practice (though not strictly enforced) to create an issue that you can link to before you start making major changes.
 
 1. Create your local branch:
 * Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
@@ -97,6 +102,8 @@ To create an issue:
 * Delete the remote branch with `git push origin --delete dev/whatever`.
 * Delete the branch on your computer with `git branch -D dev/whatever`.
 * Close the issue, if there was one.
+
+Changes should appear on the documentation website within a few hours.
 
 # Review a pull request
 
