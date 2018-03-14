@@ -69,8 +69,8 @@ To create an issue:
 * `git status -s` shows which files have been changed.
 * `git add -A` will add all of the changed files, or you can choose a specific file by using `git add path/to/file.rst`.
 * There are two ways to add a commit message:
-** For a short message, use the -m flag followed by your message in parentheses - `git commit -m` "This is my commit message"
-** For a longer message, entering `git commit` will take you to an editor where you can add more information, including multi-line and formatted text. Writing-out and escaping the editor will depend on your system. For Linux, hit ctrl+o, then enter, then ctrl+x.
+  * For a short message, use the -m flag followed by your message in parentheses - `git commit -m` "This is my commit message"
+  * For a longer message, entering `git commit` will take you to an editor where you can add more information, including multi-line and formatted text. Writing-out and escaping the editor will depend on your system. For Linux, hit ctrl+o, then enter, then ctrl+x.
 
 5. Push your changes:
 * `git push -u origin dev/whatever` will send your changes to Github, where they can be reviewed.
@@ -100,6 +100,6 @@ To create an issue:
 
 # Review a pull request
 
-Go to github and find PR
-Click on Files changed and then Review changes to comment or approve 
-Merge PR - done by original person
+* In Github, find the PR you'd like to review.
+* Click on **Files changed** and then **Review changes** to comment on the documentation and/or approve the changes.
+* The original author can then merge the PR.
