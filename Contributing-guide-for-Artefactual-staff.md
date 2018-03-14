@@ -44,21 +44,54 @@ To create an issue:
 
 # Make a major change
 
-If you are going to fix something in the documentation,
+1. Create your local branch:
+* Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
+* `git checkout -b dev/whatever` will create a new local branch, the name should reflect an identified problem (if it relates to an issue, call it something like dev/issue-43-fix-mcp-links).
 
-Create a branch and push
-git checkout -b dev/whatever - this will create a new local branch, the name should reflect an identified problem (if it relates to an issue, call it something like dev/issue-43-fix-mcp-links)
-Set upstream branch
-See all upstream branches with git ls-remote
-Set upstream branch with git branch --set-upstream-to=origin/<branch> dev/whatever, replacing <branch> with the name of the branch (i.e. origin/master, origin/1.7)
-Check that branch is tracking properly by doing git pull --rebase - you should get an “up to date” message
-Make your changes
-If docs, make clean html to ensure there are no formatting or crosslink errors
-git status -s - show which files have changed
-git add -A (or specific file)
-git commit
-Using the -m flag will allow you to enter a short message; if you want to add a longer message, use git commit to get an editor where you can add more/multi-line, etc.
-When you’re done, hit ctrl+o - enter - ctrl+x
-Note the keywords 
-See https://chris.beams.io/posts/git-commit/ for how to write a nice commit message
-git push -u origin dev/whatever
+2. Set the upstream branch:
+* See all upstream branches with `git ls-remote`.
+* Set upstream branch with `git branch --set-upstream-to=origin/<branch> dev/whatever`, replacing <branch> with the name of the branch that you want to fold your changes into (i.e. origin/master, origin/1.7).
+* Check that branch is tracking properly by doing `git pull --rebase` - you should get an “up to date” message.
+
+3. Make your changes:
+* Make the changes to your branch by editing the .rst files.
+* Make sure to run `make clean html` to ensure there are no formatting or crosslink errors.
+
+4. Create a commit:
+* `git status -s` shows which files have been changed.
+* `git add -A` will add all of the changed files, or you can choose a specific file by using `git add filename.rst`
+* There are two ways to add a commit message:
+** For a short message, use the -m flag followed by your message in parentheses - `git commit -m` "This is my commit message"
+** For a longer message, entering `git commit` will take you to an editor where you can add more information, including multi-line and formatted text. Writing-out and escaping the editor will depend on your system. For Linux, hit ctrl+o, then enter, then ctrl+x.
+
+5. Push your changes:
+* `git push -u origin dev/whatever` will send your changes to Github, where they can be reviewed.
+
+6. Create a pull request:
+* Go to the project in Github and click on **Pull requests**, then **New pull request**
+* The base branch should be the version of the docs that you want to merge your changes into (i.e. 1.7). The compare branch should be the branch that you just pushed (i.e. dev/whatever).
+* Add yourself as assignee, select reviewers, and add any labels or milestones that you need.
+* Complete PR
+
+7. Wait for someone to [review your pull request](#review-a-pull-request).
+* Based on their feedback, you might need to make more changes. Simply make your changes, then repeat steps 4 and 5 above. The new commits will be added to the PR.
+
+8. Merge your pull request:
+* **Do not use the merge button in the interface!** Currently, this has to be done from the command line.
+* Switch to the branch that you are merging the commits into (i.e. 1.7)
+* Merge the commits using `git merge --ff-only dev/whatever`. `--ff-only` ensures that the commits are merged one after another, not on top of each other.
+* `git log` shows the commit log so that you can be sure that you're merged the right stuff .
+* `git push` pushes the changes to the remote branch.
+* The PR should now have the status of merged in the UI (it’s purple!).
+
+9. Clean up:
+* Make sure that your work has been merged properly before you delete anything!
+* Delete the remote branch with `git push origin --delete dev/whatever`.
+* Delete the branch on your computer with `git branch -D dev/whatever`.
+* Close the issue, if there was one.
+
+# Review a pull request
+
+Go to github and find PR
+Click on Files changed and then Review changes to comment or approve 
+Merge PR - done by original person
