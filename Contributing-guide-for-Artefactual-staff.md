@@ -42,6 +42,14 @@ To create an issue:
 
 # Make a minor change
 
+1. To see all branches, use `git branch -a`. Check out the branch you want to work on with `git checkout <branch>`, i.e. `git checkout 1.7`.
+2. Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
+3. Change the RST files as needed.
+4. `git add -A` will add all of the changed files, or you can choose a specific file by using `git add filename.rst`.
+5. Add a short commit message with `git commit -m “My message here.”`.
+6. Push the changes directly to the repository with `git push`.
+
+
 # Make a major change
 
 1. Create your local branch:
