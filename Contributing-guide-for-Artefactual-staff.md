@@ -48,7 +48,7 @@ Minor changes fix things like typos, formatting, or clarity. Generally speaking,
 2. Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
 3. Change the RST files as needed.
 4. `git add -A` will add all of the changed files, or you can choose a specific file by using `git add /path/to/file.rst`.
-5. Add a short commit message with `git commit -m “My message here.”`.
+5. Add a short commit message (50 characters or fewer) with `git commit -m “My message here.”`.
 6. Push the changes directly to the repository with `git push`.
 
 Changes should appear on the documentation website within a few hours.
@@ -75,7 +75,7 @@ Major changes are things like documenting a new feature, adding or reorganizing 
 * `git status -s` shows which files have been changed.
 * `git add -A` will add all of the changed files, or you can choose a specific file by using `git add path/to/file.rst`.
 * There are two ways to add a commit message:
-  * For a short message, use the -m flag followed by your message in parentheses - `git commit -m` "This is my commit message"
+  * For a short message (50 characters or fewer), use the -m flag followed by your message in parentheses - `git commit -m` "This is my commit message"
   * For a longer message, entering `git commit` will take you to an editor where you can add more information, including multi-line and formatted text. Writing-out and escaping the editor will depend on your system. For Linux, hit ctrl+o, then enter, then ctrl+x.
 
 5. Push your changes:
