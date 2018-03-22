@@ -8,6 +8,9 @@ There are a few different things that staff do to add to the documentation:
 
 * [Make a major change](#make-a-major-change) - create an issue that describes a problem in the documentation, make the necessary changes in a branch, submit a pull request for review, and then merge your change into the main repository.
 
+  * [Rebase your branch](#rebase-your-branch)
+  * [Squash your commits](#squash-your-commits)
+
 * [Review a pull request](#review-a-pull-request) - look at someone else's proposed changes and provide feedback.
 
 # Resources
