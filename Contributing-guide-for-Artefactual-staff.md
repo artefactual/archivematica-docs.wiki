@@ -92,7 +92,7 @@ Major changes are things like documenting a new feature, adding or reorganizing 
 
 8. Merge your pull request:
 * **Do not use the merge button in the interface!** Currently, this has to be done from the command line.
-* Switch to the branch that you are merging the commits into (i.e. 1.7)
+* Check out the branch that you are merging the commits into (i.e. 1.7)
 * Merge the commits using `git merge --ff-only dev/whatever`. `--ff-only` ensures that the commits are merged one after another, not on top of each other.
 * `git log` shows the commit log so that you can be sure that you're merged the right stuff .
 * `git push` pushes the changes to the remote branch.
@@ -105,6 +105,18 @@ Major changes are things like documenting a new feature, adding or reorganizing 
 * Close the issue, if there was one.
 
 Changes should appear on the documentation website within a few hours.
+
+## Rebase your branch
+
+Sometimes there's a gap between pushing your branch up to Github and merging it into the main repository. During this time someone else might merge their changes to the main repository - meaning that the branch you were working on isn't up to date. Worry not! It's easy to rebase your branch to include their work.
+
+The instructions below use 1.7 for the main documentation branch; replace 1.7 with whatever branch you are merging your changes into.
+
+1. From the terminal, check out the main branch: `git checkout 1.7`
+2. Pull down the changes into the main branch: `git pull --rebase`
+3. Now check out your local branch again: `git checkout dev/issue-85-add-readme`
+4. Rebase your local branch to pull : `git rebase 1.7`
+5. Push your changes to the remote branch: `git push -f`
 
 # Review a pull request
 
