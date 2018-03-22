@@ -55,6 +55,14 @@ Changes should appear on the documentation website within a few hours.
 
 # Make a major change
 
+##Terminology
+
+* Local branch: the branch of the documentation that you create on your computer, where you make your changes.
+* Remote branch: a copy of your local branch that has been pushed to GitHub
+* Main branch: the version of the documentation that you are going to merge your changes into (in the documentation repository, these are named 1.6, 1.7, etc.)
+
+## Steps
+
 Major changes are things like documenting a new feature, adding or reorganizing a page, or substantially changing existing content. The review process ensures that someone else verifies the documentation before it is published. It's good practice (though not strictly enforced) to create an issue that you can link to before you start making major changes.
 
 1. Create your local branch:
@@ -108,15 +116,68 @@ Changes should appear on the documentation website within a few hours.
 
 ## Rebase your branch
 
-Sometimes there's a gap between pushing your branch up to Github and merging it into the main repository. During this time someone else might merge their changes to the main repository - meaning that the branch you were working on isn't up to date. Worry not! It's easy to rebase your branch to include their work.
+Sometimes there's a gap between pushing your branch up to Github and merging it into the main repository. During this time someone else might merge their changes to the main branch - meaning that your local branch isn't up to date. Worry not! It's easy to rebase your branch to include their work.
 
-The instructions below use 1.7 for the main documentation branch; replace 1.7 with whatever branch you are merging your changes into.
+The instructions below use 1.7 for the main branch; replace 1.7 with whatever branch you are merging your changes into.
 
 1. From the terminal, check out the main branch: `git checkout 1.7`
 2. Pull down the changes into the main branch: `git pull --rebase`
 3. Now check out your local branch again: `git checkout dev/issue-85-add-readme`
 4. Rebase your local branch to pull : `git rebase 1.7`
 5. Push your changes to the remote branch: `git push -f`
+
+## Squash your commits
+
+If your pull request includes many small commits, it's good practice to squash them into one big commit for the hygiene of the repository. To squash your commits, follow these steps after pushing all your changes to the remote branch but before merging your changes into the main branch.
+
+This is optional. Proceed with caution!
+
+1. Check out your local branch
+2. Run `git rebase -i HEAD~8`. This will display a list like this:
+
+   ```
+   pick 6b3cd38 Issue 954 update ubuntu firewall instructions
+   pick 636c4b3 Issue 954 incorporating edits to Ubuntu install instructions
+   pick 23c5ac7 Add outline of AtoM DIP Upload process
+   pick 42d49a1 Remove 'Interface options' from docs in Admin tab, #98
+   pick 331d2a3 Minor update to CentOS install instructions
+   pick b40014f first pass at a README for the docs
+   pick cac51ff Fixed some typos!
+   pick 11ed62d Fixed typos and abbreviations
+   ```
+
+   This is a list of the last 8 commits for the repository. Note that it's in reverse order - the bottom commit is the most recent one. Instead of merging three commits, two of which are minor fixes, it would be tidier to have one commit that included those fixes. To squash them together, you'll need to decide which changes are minor (or fixups) - in this case, both the typo changes.
+
+3. Running the above command will have placed you in edit mode. Change the word "pick" to "fixup" for both of the minor changes, so that the list looks like this:
+
+   ```
+   pick 6b3cd38 Issue 954 update ubuntu firewall instructions
+   pick 636c4b3 Issue 954 incorporating edits to Ubuntu install instructions
+   pick 23c5ac7 Add outline of AtoM DIP Upload process
+   pick 42d49a1 Remove 'Interface options' from docs in Admin tab, #98
+   pick 331d2a3 Minor update to CentOS install instructions
+   pick b40014f first pass at a README for the docs
+   fixup cac51ff Fixed some typos!
+   fixup 11ed62d Fixed typos and abbreviations
+   ```
+
+   This will merge the two fixups into the commit above them.
+
+4. Save your changes and exit the editor.
+* In GNU nano, `esc`, `ctrl+o`, `enter`, `ctrl+x`.
+* In vi/vim, `esc`, `:wq`
+
+5. Now run `git log -1`. This shows your latest commit. It should be the main commit.
+
+   ```
+   commit 0ce8add48e339acdd5e1c3e2762347d1562b195f
+   Author: username <email@example.com>
+   Date:   Wed Mar 14 15:54:08 2018 -0700
+   
+       First pass at a README for the docs
+   ```
+
+6. Now merge your local branch into the main branch as usual, following step 8 above.
 
 # Review a pull request
 
