@@ -180,7 +180,9 @@ This is optional. Proceed with caution!
        First pass at a README for the docs
    ```
 
-6. Now merge your local branch into the main branch as usual, following step 8 above.
+6. Force push the fixed-up commit to the remote branch with `git push -f`.
+
+7. Now merge your local branch into the main branch as usual, following step 8 above.
 
 # Review a pull request
 
