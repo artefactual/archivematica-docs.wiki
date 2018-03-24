@@ -58,7 +58,7 @@ Changes should appear on the documentation website within a few hours.
 
 # Make a major change
 
-##Terminology
+## Terminology
 
 * Local branch: the branch of the documentation that you create on your computer, where you make your changes.
 * Remote branch: a copy of your local branch that has been pushed to GitHub
