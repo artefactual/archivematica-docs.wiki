@@ -47,12 +47,12 @@ To create an issue:
 
 Minor changes fix things like typos, formatting, or clarity. Generally speaking, there's no need for someone else to review these changes, and it's not necessary to create an accompanying Github issue.
 
-1. To see all branches, use `git branch -a`. Check out the branch you want to work on with `git checkout <branch>`, i.e. `git checkout 1.7`.
+1. To see all branches, use `git branch -a`. Check out the branch you want to work on with `git checkout <branch>`, i.e. `git checkout 1.7`
 2. Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
 3. Change the RST files as needed.
-4. `git add -A` will add all of the changed files, or you can choose a specific file by using `git add /path/to/file.rst`.
-5. Add a short commit message (50 characters or fewer) with `git commit -m “My message here.”`.
-6. Push the changes directly to the repository with `git push`.
+4. `git add -A` will add all of the changed files, or you can choose a specific file by using `git add /path/to/file.rst`
+5. Add a short commit message (50 characters or fewer) with `git commit -m “My message here.”`
+6. Push the changes directly to the repository with `git push`
 
 Changes should appear on the documentation website within a few hours.
 
@@ -74,7 +74,7 @@ Major changes are things like documenting a new feature, adding or reorganizing 
   * Start your branch name with `dev/` to indicate that this is a development branch - that is, a temporary branch where work is being done. The name should reflect an identified problem. If it relates to an issue, reflect the issue number by calling it something like dev/issue-43-fix-mcp-links.
 
 2. Set the upstream branch:
-* See all upstream branches with `git ls-remote`.
+* See all upstream branches with `git ls-remote`
 * Set upstream branch with `git branch --set-upstream-to=origin/<branch> dev/whatever`, replacing <branch> with the name of the branch that you want to fold your changes into (i.e. origin/master, origin/1.7).
 * Check that branch is tracking properly by doing `git pull --rebase` - you should get an “up to date” message.
 
@@ -84,10 +84,12 @@ Major changes are things like documenting a new feature, adding or reorganizing 
 
 4. Create a commit:
 * `git status -s` shows which files have been changed.
-* `git add -A` will add all of the changed files, or you can choose a specific file by using `git add path/to/file.rst`.
+* `git add -A` will add all of the changed files, or you can choose a specific file by using `git add path/to/file.rst`
 * There are two ways to add a commit message:
-  * For a short message (50 characters or fewer), use the -m flag followed by your message in parentheses - `git commit -m` "This is my commit message"
-  * For a longer message, entering `git commit` will take you to an editor where you can add more information, including multi-line and formatted text. Writing-out and escaping the editor will depend on your system. For Linux, hit ctrl+o, then enter, then ctrl+x.
+  * For a short message (50 characters or fewer), use the -m flag followed by your message in parentheses - `git commit -m "This is my commit message"`
+  * For a longer message, entering `git commit` will take you to an editor where you can add more information, including multi-line and formatted text. Save your changes and exit the editor.
+    * In GNU nano, `esc`, `ctrl+o`, `enter`, `ctrl+x`
+    * In vi/vim, `esc`, `:wq`
 
 5. Push your changes:
 * `git push -u origin dev/whatever` will send your changes to Github, where they can be reviewed.
@@ -111,8 +113,8 @@ Major changes are things like documenting a new feature, adding or reorganizing 
 
 9. Clean up:
 * Make sure that your work has been merged properly before you delete anything!
-* Delete the remote branch with `git push origin --delete dev/whatever`.
-* Delete the branch on your computer with `git branch -D dev/whatever`.
+* Delete the remote branch with `git push origin --delete dev/whatever`
+* Delete the branch on your computer with `git branch -D dev/whatever`
 * Close the issue, if there was one.
 
 Changes should appear on the documentation website within a few hours.
@@ -167,7 +169,7 @@ This is optional. Proceed with caution!
    This will merge the two fixups into the commit above them.
 
 4. Save your changes and exit the editor.
-* In GNU nano, `esc`, `ctrl+o`, `enter`, `ctrl+x`.
+* In GNU nano, `esc`, `ctrl+o`, `enter`, `ctrl+x`
 * In vi/vim, `esc`, `:wq`
 
 5. Now run `git log -1`. This shows your latest commit. It should be the main commit.
