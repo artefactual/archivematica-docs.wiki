@@ -52,7 +52,7 @@ To make changes in the Github user interface:
    * Compare: The branch place you made your edits. Often this is given a default name like *patch-1*.
 7. Click on **Create pull request** to submit your changes.
 
-Once you've created a pull request, Artefactual staff will review it and provide feedback, if needed.
+Once you've created a pull request, Artefactual staff will review it and provide feedback, if needed. Approved pull requests will be integrated by Artefactual staff and the user @qubot will close the open pull request rather than merge it, indicating that it has been merged to the master branch (which is not hosted on github).
 
 ### Using Sphinx on your local computer
 
