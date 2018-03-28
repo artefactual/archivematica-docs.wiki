@@ -2,11 +2,11 @@ The Archivematica project uses the [Sphinx Documentation Generator](http://www.s
 
 [reStructuredText](http://docutils.sourceforge.net/rst.html) (reST) is a lightweight markup language used in Sphinx documentation, which is human-readable in either raw (e.g. the text file itself) or processed (e.g. HTML document) form.
 
-## Editing on Github
+## Editing on GitHub
 
-You can edit the documentation directly on Github and send in a pull request through the user interface. This is ideal for smaller changes. If you have larger changes to suggest, we recommend that you edit the files locally so that you can check the formatting using Sphinx's HTML document generator.
+You can edit the documentation directly on GitHub and send in a pull request through the user interface. This is ideal for smaller changes. If you have larger changes to suggest, we recommend that you edit the files locally so that you can check the formatting using Sphinx's HTML document generator.
 
-For more information on using the Github UI to propose changes, see the [Contributing guide for community members](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#through-the-github-ui).
+For more information on using the GitHub UI to propose changes, see the [Contributing guide for community members](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#through-the-github-ui).
 
 ## Editing locally
 
@@ -20,6 +20,6 @@ You must first install Sphinx and clone the documentation repository:
 4. Clone the documentation repository: `git clone git@github.com:artefactual/archivematica-docs.git`.
 5. Run `git pull --rebase` to make sure you’re up to date.
 
-For more information on using the Github UI to propose changes, see the Sphinx section of the [Contributing guide for community members](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#using-sphinx-on-your-local-computer).
+For more information on using the GitHub UI to propose changes, see the Sphinx section of the [Contributing guide for community members](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#using-sphinx-on-your-local-computer).
 
 Artefactual staff should edit documentation locally and push changes through gitolite. See the [Contributing guide for Artefactual staff](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-Artefactual-staff) for more information.
