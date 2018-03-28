@@ -14,10 +14,10 @@ It's also possible to edit the documentation locally using a text editor on your
 
 You must first install Sphinx and clone the documentation repository:
 
-1. Install pip: `sudo apt-get install python-pip`.
-2. Install Sphinx: `sudo pip install -U Sphinx`.
-3. Locate the clone link by going to the main page of the repository, clicking on **Clone or download**, and copying the URL. In this case, the URL is `git@github.com:artefactual/archivematica-docs.git`.
-4. Clone the documentation repository: `git clone git@github.com:artefactual/archivematica-docs.git`.
+1. Install pip: `sudo apt-get install python-pip`
+2. Install Sphinx: `sudo pip install -U Sphinx`
+3. Locate the clone link by going to the main page of the repository, clicking on **Clone or download**, and copying the URL. In this case, the URL is `git@github.com:artefactual/archivematica-docs.git`
+4. Clone the documentation repository: `git clone git@github.com:artefactual/archivematica-docs.git`
 5. Run `git pull --rebase` to make sure you’re up to date.
 
 For more information on using the GitHub UI to propose changes, see the Sphinx section of the [Contributing guide for community members](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#using-sphinx-on-your-local-computer).
