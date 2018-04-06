@@ -88,8 +88,8 @@ Major changes are things like documenting a new feature, adding or reorganizing 
 * There are two ways to add a commit message:
   * For a short message (50 characters or fewer), use the -m flag followed by your message in parentheses - `git commit -m "This is my commit message"`
   * For a longer message, entering `git commit` will take you to an editor where you can add more information, including multi-line and formatted text. Save your changes and exit the editor.
-    * In GNU nano, `esc`, `ctrl+o`, `enter`, `ctrl+x`
-    * In vi/vim, `esc`, `:wq`
+    * In GNU nano: `ctrl+o`, `enter`, `ctrl+x`
+    * In vi/vim: `esc`, `:wq`
 
 5. Push your changes:
 * `git push -u origin dev/whatever` will send your changes to Github, where they can be reviewed.
