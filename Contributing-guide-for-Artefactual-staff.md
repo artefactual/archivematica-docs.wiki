@@ -169,8 +169,8 @@ This is optional. Proceed with caution!
    This will merge the two fixups into the commit above them.
 
 4. Save your changes and exit the editor.
-* In GNU nano, `esc`, `ctrl+o`, `enter`, `ctrl+x`
-* In vi/vim, `esc`, `:wq`
+* In GNU nano: `ctrl+o`, `enter`, `ctrl+x`
+* In vi/vim: `esc`, `:wq`
 
 5. Now run `git log -1`. This shows your latest commit. It should be the main commit.
 
@@ -188,6 +188,6 @@ This is optional. Proceed with caution!
 
 # Review a pull request
 
-* In Github, find the PR you'd like to review.
+* In GitHub, find the PR you'd like to review.
 * Click on **Files changed** and then **Review changes** to comment on the documentation and/or approve the changes.
 * The original author can then merge the PR.
