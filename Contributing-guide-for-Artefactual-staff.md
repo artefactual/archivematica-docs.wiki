@@ -153,7 +153,7 @@ This is optional. Proceed with caution!
 
    This is a list of the last 8 commits for the repository. Note that it's in reverse order - the bottom commit is the most recent one. Instead of merging three commits, two of which are minor fixes, it would be tidier to have one commit that included those fixes. To squash them together, you'll need to decide which changes are minor (or fixups) - in this case, both the typo changes.
 
-3. Running the above command will have placed you in edit mode. Change the word "pick" to "fixup" for both of the minor changes, so that the list looks like this:
+3. Hit `i` to enter edit mode. Change the word "pick" to "fixup" for both of the minor changes, so that the list looks like this:
 
    ```
    pick 6b3cd38 Issue 954 update ubuntu firewall instructions
