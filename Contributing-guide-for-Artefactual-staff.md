@@ -13,6 +13,8 @@ There are a few different things that staff do to add to the documentation:
 
 * [Review a pull request](#review-a-pull-request) - look at someone else's proposed changes and provide feedback.
 
+* [Merge a community PR](#merge-a-community-pr)
+
 # Resources
 
 Before contributing to the documentation, please read the following pages:
@@ -182,7 +184,7 @@ This is optional. Proceed with caution!
        First pass at a README for the docs
    ```
 
-6. Force push the fixed-up commit to the remote branch with `git push -f`.
+6. Force push the fixed-up commit to the remote branch with `git push -f`
 
 7. Now merge your local branch into the main branch as usual, following step 8 above.
 
@@ -191,3 +193,17 @@ This is optional. Proceed with caution!
 * In GitHub, find the PR you'd like to review.
 * Click on **Files changed** and then **Review changes** to comment on the documentation and/or approve the changes.
 * The original author can then merge the PR.
+
+# Merge a community PR
+
+After reviewing a non-Artefactual user's pull request, it can be merged by following the steps below.
+
+1. Go to the user's Github page and get the URL of their branch.
+
+2. In your terminal, add the user's branch: `git remote add -f name https://github.com/user/whatever.git`
+* Note that `name` can be anything you want.
+
+3. Cherry-pick the commit: `git cherry-pick 5ba3d7b`
+* The numbers and letters at the end represent the unique alphanumeric hash of the commit. The first seven numbers are usually unique enough, but you can also grab the full hash by copying it from **Commit* tab of the PR.
+
+4. Push to the remote branch: `git push`
