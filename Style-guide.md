@@ -1,12 +1,10 @@
 ## Table of contents
 
-* [1. Structure](#1-structure)
-
-* [2. Audience](#2-audience)
-
-* [3. Writing style](#3-documentation-style)
-
-* [4. Commit messages](#4-commit-messages)
+1.  [Structure](#1-structure)
+1.  [Audience](#2-audience)
+1.  [Writing style](#3-documentation-style)
+1.  [Commit messages](#4-commit-messages)
+1.  [Sources](#sources)
 
 
 ## 1. Structure
