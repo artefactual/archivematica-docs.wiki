@@ -1,8 +1,8 @@
-The workflow for Artefactual staff is similar to that of any other user, with some additional permissions granted. You will need to talk to an Artefactual sysadmin to get read-write permission for the archivematica-docs repo and the gitolite server.
-
-There are a few different things that staff do to add to the documentation:
+The workflow for Artefactual staff is similar to that of any other user, with some additional permissions granted. You will need to **talk to an Artefactual sysadmin to get read-write permission for the archivematica-docs repo and the gitolite server**. Once you have done that, you are ready to start editing the documentation!
 
 * [Create an issue](#create-an-issue) - create an issue that describes a problem in the documentation so that you or someone else can fix it later.
+
+* [Set up a local edit environment](#set-up-a-local-edit-environment) - get access to the documentation so that you can make changes.
 
 * [Make a minor change](#make-a-minor-change) - fix a typo, formatting issue, or other small change directly without going through the PR and review process.
 
