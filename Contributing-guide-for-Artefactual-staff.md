@@ -60,7 +60,7 @@ You must first install Sphinx and clone the documentation repository:
 3. Locate the clone link by going to the main page of the repository, clicking on **Clone or download**, and copying the URL. In this case, the URL is `git@github.com:artefactual/archivematica-docs.git`
    * You must amend this URL to point to gitolite rather than GitHub. Ask a sysadmin for more information.
 
-4. Clone the repository: `git clone git@[gitolite-url]archivematica-docs.git`
+4. Clone the repository: `git clone git@[gitolite-url]:archivematica-docs.git`
 
 5. Run `git pull --rebase` to make sure you’re up to date.
 
