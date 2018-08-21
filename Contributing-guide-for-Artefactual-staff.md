@@ -51,7 +51,7 @@ To create an issue:
 
 Minor changes fix things like typos, formatting, or clarity. Generally speaking, there's no need for someone else to review these changes, and it's not necessary to create an accompanying Github issue.
 
-1. First, ensure that you have followed the instructions to set up a local edit environment.
+1. First, ensure that you have followed the instructions to [set up a local edit environment](#set-up-a-local-edit-environment).
 2. To see all branches, use `git branch -a`. Check out the branch you want to work on with `git checkout <branch>`, i.e. `git checkout 1.7`
 3. Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
 4. Change the RST files as needed.
@@ -73,7 +73,7 @@ Changes should appear on the documentation website within a few hours.
 
 Major changes are things like documenting a new feature, adding or reorganizing a page, or substantially changing existing content. The review process ensures that someone else verifies the documentation before it is published. It's good practice (though not strictly enforced) to create an issue that you can link to before you start making major changes.
 
-1. First, follow the instructions to [https://github.com/artefactual/archivematica-docs/wiki/Technical-details#editing-locally](edit locally).
+1. First, ensure that you have followed the instructions to [set up a local edit environment](#set-up-a-local-edit-environment).
 
 2. Create your local branch:
 * Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
