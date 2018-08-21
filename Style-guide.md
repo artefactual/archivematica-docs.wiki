@@ -23,7 +23,9 @@ Chapters generally correspond to tabs in the interface (such as transfer and ing
 
 Though somewhat less strictly enforced than the creation of a new manual, new chapters should only be created if there is consensus with Artefactual staff. We suggest [filing an issue](https://github.com/artefactual/archivematica-docs/issues) for discussion before you make a chapter-level change.
 
-Chapters do not need to be linked to any toctrees or indexes.
+The Archivematica documentation also contains sub-chapters, which are represented as directories within the chapter directory. The [installation and setup](https://github.com/artefactual/archivematica-docs/tree/1.7/admin-manual/installation-setup) chapter in the Admin Manual includes sub-chapters for customization, installation, integrations, and upgrading.
+
+Chapters and sub-chapters do not need to be linked to any toctrees or indexes.
 
 ### Pages
 
