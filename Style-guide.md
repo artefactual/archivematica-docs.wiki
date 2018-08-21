@@ -1,3 +1,8 @@
+* [1. Structure](#1-structure)
+* [Administrator manual](https://www.archivematica.org/en/docs/archivematica-1.7/#administrator-manual)
+* [User manual](https://www.archivematica.org/en/docs/archivematica-1.7/#user-manual)
+
+
 ## 1. Structure
 
 ### Manuals
