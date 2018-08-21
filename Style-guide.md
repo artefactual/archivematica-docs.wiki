@@ -1,7 +1,7 @@
 * [1. Structure](#1-structure)
-* [Administrator manual](https://www.archivematica.org/en/docs/archivematica-1.7/#administrator-manual)
-* [User manual](https://www.archivematica.org/en/docs/archivematica-1.7/#user-manual)
-
+* [2. Audience](#2-audience)
+* [3. Writing style](#3-documentation-style)
+* [4. Commit messages](#4-commit-messages)
 
 ## 1. Structure
 
@@ -52,7 +52,7 @@ Assume that the audience has some background knowledge of digital preservation, 
 
 The Archivematica documentation is the place where users learn to use the software. Users are not looking for a narrative; they are looking for an answer. Write to answer the user's question, providing clear instructions for use of Archivematica.
 
-## 3. Documentation style
+## 3. Writing style
 
 ### Golden rules
 
@@ -110,7 +110,7 @@ From the [GNOME Documentation Style Guide V1.6, section 1.2](https://developer.g
 * Use gentler admonitions (such as IMPORTANT or NOTE) sparingly.
 * Aim for no more than one admonition per section to reduce visual clutter.
 
-## 3. Commit messages
+## 4. Commit messages
 
 Commits have two descriptive components: the summary and the message. The summary should be the first 50 characters. Because the summary is a title it should not have a full-stop at the end of its line. A blank line is then left between that and the message which will consist of lines of up to 72 characters. Here is a model of a commit message:
 
