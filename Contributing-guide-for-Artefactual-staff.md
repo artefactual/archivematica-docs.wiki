@@ -49,12 +49,13 @@ To create an issue:
 
 Minor changes fix things like typos, formatting, or clarity. Generally speaking, there's no need for someone else to review these changes, and it's not necessary to create an accompanying Github issue.
 
-1. To see all branches, use `git branch -a`. Check out the branch you want to work on with `git checkout <branch>`, i.e. `git checkout 1.7`
-2. Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
-3. Change the RST files as needed.
-4. `git add -A` will add all of the changed files, or you can choose a specific file by using `git add /path/to/file.rst`
-5. Add a short commit message (50 characters or fewer) with `git commit -m “My message here.”`
-6. Push the changes directly to the repository with `git push`
+1. First, follow the instructions to [https://github.com/artefactual/archivematica-docs/wiki/Technical-details#editing-locally](edit the docs locally).
+2. To see all branches, use `git branch -a`. Check out the branch you want to work on with `git checkout <branch>`, i.e. `git checkout 1.7`
+3. Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
+4. Change the RST files as needed.
+5. `git add -A` will add all of the changed files, or you can choose a specific file by using `git add /path/to/file.rst`
+6. Add a short commit message (50 characters or fewer) with `git commit -m “My message here.”`
+7. Push the changes directly to the repository with `git push`
 
 Changes should appear on the documentation website within a few hours.
 
@@ -70,21 +71,23 @@ Changes should appear on the documentation website within a few hours.
 
 Major changes are things like documenting a new feature, adding or reorganizing a page, or substantially changing existing content. The review process ensures that someone else verifies the documentation before it is published. It's good practice (though not strictly enforced) to create an issue that you can link to before you start making major changes.
 
-1. Create your local branch:
+1. First, follow the instructions to [https://github.com/artefactual/archivematica-docs/wiki/Technical-details#editing-locally](edit locally).
+
+2. Create your local branch:
 * Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
 * Create a new local branch with `git checkout -b dev/whatever`, where dev/whatever is the name of the local branch.
   * Start your branch name with `dev/` to indicate that this is a development branch - that is, a temporary branch where work is being done. The name should reflect an identified problem. If it relates to an issue, reflect the issue number by calling it something like dev/issue-43-fix-mcp-links.
 
-2. Set the upstream branch:
+3. Set the upstream branch:
 * See all upstream branches with `git ls-remote`
 * Set upstream branch with `git branch --set-upstream-to=origin/<branch> dev/whatever`, replacing <branch> with the name of the branch that you want to fold your changes into (i.e. origin/master, origin/1.7).
 * Check that branch is tracking properly by doing `git pull --rebase` - you should get an “up to date” message.
 
-3. Make your changes:
+4. Make your changes:
 * Make the changes to your branch by editing the .rst files.
 * Make sure to run `make clean html` to ensure there are no formatting or crosslink errors.
 
-4. Create a commit:
+5. Create a commit:
 * `git status -s` shows which files have been changed.
 * `git add -A` will add all of the changed files, or you can choose a specific file by using `git add path/to/file.rst`
 * There are two ways to add a commit message:
@@ -93,19 +96,19 @@ Major changes are things like documenting a new feature, adding or reorganizing 
     * In GNU nano: `ctrl+o`, `enter`, `ctrl+x`
     * In vi/vim: `esc`, `:wq`
 
-5. Push your changes:
+6. Push your changes:
 * `git push -u origin dev/whatever` will send your changes to Github, where they can be reviewed.
 
-6. Create a pull request:
+7. Create a pull request:
 * Go to the project in Github and click on **Pull requests**, then **New pull request**
 * The base branch should be the version of the docs that you want to merge your changes into (i.e. 1.7). The compare branch should be the branch that you just pushed (i.e. dev/whatever).
 * Add yourself as assignee, select reviewers, and add any labels or milestones that you need.
 * Complete PR
 
-7. Wait for someone to [review your pull request](#review-a-pull-request).
+8. Wait for someone to [review your pull request](#review-a-pull-request).
 * Based on their feedback, you might need to make more changes. Simply make your changes, then repeat steps 4 and 5 above. The new commits will be added to the PR.
 
-8. Merge your pull request:
+9. Merge your pull request:
 * **Do not use the merge button in the interface!** Currently, this has to be done from the command line.
 * Check out the branch that you are merging the commits into (i.e. 1.7)
 * Merge the commits using `git merge --ff-only dev/whatever`. `--ff-only` ensures that the commits are merged one after another, not on top of each other.
@@ -113,7 +116,7 @@ Major changes are things like documenting a new feature, adding or reorganizing 
 * `git push` pushes the changes to the remote branch.
 * The PR should now have the status of merged in the UI (it’s purple!).
 
-9. Clean up:
+10. Clean up:
 * Make sure that your work has been merged properly before you delete anything!
 * Delete the remote branch with `git push origin --delete dev/whatever`
 * Delete the branch on your computer with `git branch -D dev/whatever`
@@ -186,13 +189,13 @@ This is optional. Proceed with caution!
 
 6. Force push the fixed-up commit to the remote branch with `git push -f`
 
-7. Now merge your local branch into the main branch as usual, following step 8 above.
+7. Now merge your local branch into the main branch as usual, following step 9 in the major changes section above.
 
 # Review a pull request
 
-* In GitHub, find the PR you'd like to review.
-* Click on **Files changed** and then **Review changes** to comment on the documentation and/or approve the changes.
-* The original author can then merge the PR.
+1. In GitHub, find the PR you'd like to review.
+2. Click on **Files changed** and then **Review changes** to comment on the documentation and/or approve the changes.
+3. The original author can then merge the PR.
 
 # Merge a community PR
 
