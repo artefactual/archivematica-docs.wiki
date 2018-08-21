@@ -47,6 +47,18 @@ To create an issue:
 
 # Set up a local edit environment
 
+Artefactual staff generally edit the documentation locally using a text editor on your computer, due to the configuration of our repositories - we use an intermediary server called gitolite to back up all Artefactual and Archivematica repositories, so branch management is a little more complicated than a regular GitHub process.
+
+This is also recommended so that you can use Sphinx's HTML document generator to inspect the results and look for errors.
+
+You must first install Sphinx and clone the documentation repository:
+
+1. Install [pip](https://pip.pypa.io/en/stable/installing/): `sudo apt-get install python-pip`
+2. Install [Sphinx](http://www.sphinx-doc.org/en/stable/install.html): `sudo pip install -U Sphinx`
+3. Locate the clone link by going to the main page of the repository, clicking on **Clone or download**, and copying the URL. In this case, the URL is `git@github.com:artefactual/archivematica-docs.git`.
+4. When you clone the repository, **replace @github.com with @git.artefactual.com**: `git clone git@git.artefactual.com:archivematica-docs.git`
+5. Run `git pull --rebase` to make sure you’re up to date.
+
 # Make a minor change
 
 Minor changes fix things like typos, formatting, or clarity. Generally speaking, there's no need for someone else to review these changes, and it's not necessary to create an accompanying Github issue.
