@@ -17,9 +17,9 @@ The Archivematica documentation consists of three manuals:
 * [Administrator manual](https://www.archivematica.org/en/docs/archivematica-1.7/#administrator-manual)
 * [User manual](https://www.archivematica.org/en/docs/archivematica-1.7/#user-manual)
 
-These manuals correspond to three top-level directories in the [documentation repository](https://github.com/artefactual/archivematica-docs): getting-started, admin-manual, and user-manual.
+These manuals correspond to three top-level directories in the [documentation repository](https://github.com/artefactual/archivematica-docs): [_getting-started_](https://github.com/artefactual/archivematica-docs/tree/1.7/getting-started), [_admin-manual_](https://github.com/artefactual/archivematica-docs/tree/1.7/admin-manual), and [_user-manual_](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual).
 
-The manuals are meant to be stable. Changes at this level may also require layout changes to the documentation website. New top-level directories are not added unless there is consensus amongst Artefactual staff to make a major change.
+The manuals are meant to be stable. Changes at this level may also require layout changes to the documentation website. New top-level directories should not be added unless there is consensus amongst Artefactual staff to make a major change.
 
 ### Chapters
 
@@ -38,15 +38,24 @@ Chapters do not need to be linked to any toctrees or indexes.
 
 ### Pages
 
-A page is an individual reST file,
+A page is an individual reST file, or reStructuredText file. reST files end with the extension `.rst`. All reST files should be nested within chapter directories, with the exception of the following:
+
+* contents.rst - the top-level toctree for the documentation
+* index.rst - the main index for the documentation, which acts as the homepage
+
+
 
 ### Sections
+
+TODO
+
+### Indexes
+
+TODO
 
 ### Images
 
 Images should be saved in an /images directory within the appropriate chapter. For example, in the [_transfer_](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual/transfer) chapter, there is an [images](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual/transfer/images) subdirectory that contains all images referenced in the pages in this chapter.
-
-TODO
 
 ## 2. Audience
 
