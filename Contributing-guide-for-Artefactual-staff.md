@@ -57,13 +57,11 @@ You must first install Sphinx and clone the documentation repository:
 
 2. Install [Sphinx](http://www.sphinx-doc.org/en/stable/install.html): `sudo pip install -U Sphinx`
 
-3. Locate the clone link by going to the main page of the repository, clicking on **Clone or download**, and copying the URL. In this case, the URL is `git@github.com:artefactual/archivematica-docs.git`.
-
-** You must amend this URL, replacing `@github.com` with `@git.artefactual.com` and removing `artefactual/`
-
-4. When you clone the repository, : `git clone git@git.artefactual.com:archivematica-docs.git`
+[Steps 3 & 4 - add when possible!]
 
 5. Run `git pull --rebase` to make sure you’re up to date.
+
+
 
 # Make a minor change
 
