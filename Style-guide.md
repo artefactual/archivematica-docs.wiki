@@ -14,18 +14,18 @@ The manuals are meant to be stable. Changes at this level may also require layou
 
 ### Chapters
 
-Each manual contains chapters, which are represented in the repository as subdirectories within the manual. For example, the [User manual](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual) has a chapter called [transfer](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual/transfer). Within transfer are individual reST files, as well as a directory of images that are referenced in the reST files.
+Each manual contains chapters, which are represented in the repository as subdirectories within the manual. For example, the [_User manual_](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual) has a chapter called [_transfer_](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual/transfer). Within _Transfer_ are individual reST files, as well as a directory of images that are referenced in the reST files.
 
-Chapters generally correspond to tabs in the interface (such as transfer and ingest) or topics that are in some way greater than the interface (such as metadata or translations). Be judicious about adding a new chapter. Most new features occur within an already-defined workflow. Here are two reasons that you might add a new chapter:
+Chapters generally correspond to tabs in the interface (such as _Transfer_ and _Ingest) or topics that are in some way greater than the interface (such as _Metadata_ or _Translations_). Be judicious about adding a new chapter. Most new features occur within an already-defined workflow. Here are two examples for why a new chapter was recently added:
 
 * A new tab is added to the Archivematica dashboard. For example, when the Appraisal tab was introduced in Archivematica 1.6, a chapter titled [appraisal](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual/appraisal) was added to the User manual as a place to record appraisal workflow instructions.
 * A feature is introduced that has implications outside of the user interface. For example, when internationalization hooks were added to the code, a chapter titled [translations](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual/translations) was added to the User Manual as a place to put translation instructions.
 
 Though somewhat less strictly enforced than the creation of a new manual, new chapters should only be created if there is consensus with Artefactual staff. We suggest [filing an issue](https://github.com/artefactual/archivematica-docs/issues) for discussion before you make a chapter-level change.
 
-The Archivematica documentation also contains sub-chapters, which are represented as directories within the chapter directory. The [installation and setup](https://github.com/artefactual/archivematica-docs/tree/1.7/admin-manual/installation-setup) chapter in the Admin Manual includes sub-chapters for customization, installation, integrations, and upgrading.
+Chapters can contain sub-directories if needed. The [installation and setup](https://github.com/artefactual/archivematica-docs/tree/1.7/admin-manual/installation-setup) chapter in the Admin Manual includes sub-directories for customization, installation, integrations, and upgrading. These sub-directories are not required, but can be helpful for organizing a chapter that covers many topics.
 
-Chapters and sub-chapters do not need to be linked to any toctrees or indexes.
+Chapters do not need to be linked to any toctrees or indexes.
 
 ### Pages
 
