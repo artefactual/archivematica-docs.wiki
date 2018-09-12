@@ -142,9 +142,19 @@ Information about this section. This section has an anchor since it's a first-le
 
 ```
 
+#### Text blocks
+
+Text blocks should truncated after 80 characters.
+
+```
+Archivematica packages are hosted at packages.archivematica.org as a central
+place to store packages for multiple operating systems. Packages for both Ubuntu
+14.04 and 16.04 are available.
+```
+
 #### Links
 
-In the Archivematica documentation we are slowly 
+In the Archivematica documentation we are slowly converting all links to use hyperlink targets, rather than embedded inline. This helps keep text blocks tidy.
 
 #### End of page
 
