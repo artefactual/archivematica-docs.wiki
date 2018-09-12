@@ -43,19 +43,111 @@ A page is an individual reST file, or reStructuredText file. reST files end with
 * contents.rst - the top-level toctree for the documentation
 * index.rst - the main index for the documentation, which acts as the homepage
 
+All pages should begin with an anchor, which acts as the linking mechanism for the page. Below the anchor there should be a title, which is title-cased and enclosed top and bottom by equals signs. Note that the equals signs should match the length of the title. The title should be followed by introductory text about the page.
 
+```
+.. _my-great-page:
 
-### Sections
+===================
+My Great Page Title
+===================
 
-**Headings**
+Introductory page text goes here.
+```
 
-Top level: ===
+#### Section headings
 
-Second level: ---
+To break up longer pages, use section headings. Section headings in reStructuredText are a single line of text (no line breaks!) with an underline adornment. Similar to the title, the underline adornment should match the length of the title. Section headings should be sentence-case.
 
-Third level: ^^^
+Section headings should be preceded by an anchor, which are used to link to the section from anywhere else in the documentation, including this page's table of contents. All first-level headings should be listed in the table of contents and therefore require an anchor. Lower-level headings only require a heading if you would like to include them in the table of contents or link to them from anywhere else in the documentation.
 
-Fourth level: +++
+```
+.. _my-great-page:
+
+===================
+My Great Page Title
+===================
+
+Introductory page text goes here.
+
+.. _first-level:
+
+This is a first-level section
+=============================
+
+Information about this section.
+
+A second-level section
+----------------------
+
+Detailed information about this subsection. Note that this section does not have an anchor as we aren't going to link to it from anywhere else.
+
+.. _another-first-level:
+
+This is another first-level section
+===================================
+
+Information about this section. This section has an anchor since it's a first-level section that will be reflected in the table of contents.
+
+```
+
+reStructuredText allows you to use any non-alpha-numeric character for the underline adornment; however, pages must be internally consistent. The Archivematica documentation has not been particularly consistent across pages with the characters used for adornment, but going forward we will try to use the following:
+
+* First level: ===
+* Second level: ---
+* Third level: ^^^
+* Fourth level: +++
+
+#### Table of contents
+
+Include a table of contents after the page's introductory text block, linking to the anchor for each section. In reStructuredText, tables of contents are built by hand. The table of contents should be preceded by the italicized phrase _On this page_.
+
+```
+.. _my-great-page:
+
+===================
+My Great Page Title
+===================
+
+Introductory page text goes here.
+
+*On this page*
+
+* :ref:`This is a first-level section <first-level>`
+* :ref:`This is another first-level section <another-first-level>`
+
+.. _first-level:
+
+This is a first-level section
+=============================
+
+Information about this section.
+
+A second-level section
+----------------------
+
+Detailed information about this subsection. Note that this section does not have an anchor as we aren't going to link to it from anywhere else.
+
+.. _another-first-level:
+
+This is another first-level section
+===================================
+
+Information about this section. This section has an anchor since it's a first-level section that will be reflected in the table of contents.
+
+```
+
+#### Links
+
+In the Archivematica documentation we are slowly 
+
+#### End of page
+
+All pages should have a _Back to the top_ link at the bottom of the page, which refers to the anchor preceding the title.
+
+```
+:ref:`Back to the top <my-great-page>`
+```
 
 ### Indexes
 
