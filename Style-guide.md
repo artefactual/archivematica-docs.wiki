@@ -1,6 +1,11 @@
 ## Table of contents
 
 1.  [Structure](#1-structure)
+    * [Manuals](#manuals)
+    * [Chapters](#chapters)
+    * [Pages](#pages)
+    * [Indexes](#indexes)
+    * [Images](#images)
 1.  [Audience](#2-audience)
 1.  [Writing style](#3-documentation-style)
 1.  [Commit messages](#4-commit-messages)
