@@ -78,12 +78,12 @@ Introductory page text goes here.
 .. _first-level:
 
 This is a first-level section
-=============================
+-----------------------------
 
 Information about this section.
 
 A second-level section
-----------------------
+^^^^^^^^^^^^^^^^^^^^^^
 
 Detailed information about this subsection. Note that this section does not have
 an anchor as we aren't going to link to it from anywhere else.
@@ -91,7 +91,7 @@ an anchor as we aren't going to link to it from anywhere else.
 .. _another-first-level:
 
 This is another first-level section
-===================================
+-----------------------------------
 
 Detailed information about this subsection. Note that this section does not have
 an anchor as we aren't going to link to it from anywhere else.
@@ -100,10 +100,11 @@ an anchor as we aren't going to link to it from anywhere else.
 
 reStructuredText allows you to use any non-alpha-numeric character for the underline adornment; however, pages must be internally consistent. The Archivematica documentation has not been particularly consistent across pages with the characters used for adornment, but going forward we will try to use the following:
 
-* First level: ===
-* Second level: ---
-* Third level: ^^^
-* Fourth level: +++
+* Title: ===
+* First level: ---
+* Second level: ^^^
+* Third level: +++
+* Fourth level: ###
 
 #### Table of contents
 
@@ -126,12 +127,12 @@ Introductory page text goes here.
 .. _first-level:
 
 This is a first-level section
-=============================
+-----------------------------
 
 Information about this section.
 
 A second-level section
-----------------------
+^^^^^^^^^^^^^^^^^^^^^^
 
 Detailed information about this subsection. Note that this section does not have
 an anchor as we aren't going to link to it from anywhere else.
@@ -139,7 +140,7 @@ an anchor as we aren't going to link to it from anywhere else.
 .. _another-first-level:
 
 This is another first-level section
-===================================
+-----------------------------------
 
 Information about this section. This section has an anchor since it's a
 first-level section that will be reflected in the table of contents.
