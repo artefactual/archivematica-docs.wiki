@@ -47,7 +47,12 @@ A page is an individual reST file, or reStructuredText file. reST files end with
 
 ### Sections
 
-TODO
+**Headings**
+
+Top level: ===
+Second level: ---
+Third level: ^^^
+Fourth level: +++
 
 ### Indexes
 
