@@ -85,14 +85,16 @@ Information about this section.
 A second-level section
 ----------------------
 
-Detailed information about this subsection. Note that this section does not have an anchor as we aren't going to link to it from anywhere else.
+Detailed information about this subsection. Note that this section does not have
+an anchor as we aren't going to link to it from anywhere else.
 
 .. _another-first-level:
 
 This is another first-level section
 ===================================
 
-Information about this section. This section has an anchor since it's a first-level section that will be reflected in the table of contents.
+Detailed information about this subsection. Note that this section does not have
+an anchor as we aren't going to link to it from anywhere else.
 
 ```
 
@@ -131,14 +133,16 @@ Information about this section.
 A second-level section
 ----------------------
 
-Detailed information about this subsection. Note that this section does not have an anchor as we aren't going to link to it from anywhere else.
+Detailed information about this subsection. Note that this section does not have
+an anchor as we aren't going to link to it from anywhere else.
 
 .. _another-first-level:
 
 This is another first-level section
 ===================================
 
-Information about this section. This section has an anchor since it's a first-level section that will be reflected in the table of contents.
+Information about this section. This section has an anchor since it's a
+first-level section that will be reflected in the table of contents.
 
 ```
 
@@ -152,16 +156,50 @@ place to store packages for multiple operating systems. Packages for both Ubuntu
 14.04 and 16.04 are available.
 ```
 
-#### Links
+Code blocks are an exception to this rule. A line of code can extend beyond 80 characters since reStructuredText will not understand a mid-line break.
 
-In the Archivematica documentation we are slowly converting all links to use hyperlink targets, rather than embedded inline. This helps keep text blocks tidy.
+```
+   .. code:: bash
 
-#### End of page
+      sudo sh -c 'echo "ARCHIVEMATICA_DASHBOARD_DASHBOARD_SEARCH_ENABLED=false" >> /etc/default/archivematica-dashboard'
+      sudo sh -c 'echo "ARCHIVEMATICA_MCPSERVER_MCPSERVER_SEARCH_ENABLED=false" >> /etc/default/archivematica-mcp-server'
+      sudo sh -c 'echo "ARCHIVEMATICA_MCPCLIENT_MCPCLIENT_SEARCH_ENABLED=false" >> /etc/default/archivematica-mcp-client'
+```
 
-All pages should have a _Back to the top_ link at the bottom of the page, which refers to the anchor preceding the title.
+#### Back to the top
+
+All pages should have a _Back to the top_ link at the bottom of the page, which refers to the page anchor. The link should be above the hyperlink targets.
 
 ```
 :ref:`Back to the top <my-great-page>`
+```
+
+#### Links
+
+In the Archivematica documentation we are slowly converting all links to use hyperlink targets, rather than embedded inline hyperlinks. This helps text blocks adhere to the 80-character limit.
+
+Inline hyperlinks look like this:
+
+```
+Here is a link to the `Archivematica documentation <https://www.archivematica.org/en/docs/archivematica-1.7/>`_
+```
+
+Instead, style hyperlinks as a target, like so:
+
+```
+Here is a link to the `Archivematica documentation`_. For the full list, see the
+`Dashboard install README`_, the `MCPClient install README`_, and the `MCPServer
+install README`_.
+```
+
+At the very bottom of the page, create a list of external links. This list does not need to adhere to the 80-character limit.
+
+```
+.. _`Archivematica documentation`: https://www.archivematica.org/en/docs/archivematica-1.7/
+.. _`Dashboard install README`: https://github.com/artefactual/archivematica/blob/stable/1.7.x/src/dashboard/install/README.md
+.. _`MCPClient install README`: https://github.com/artefactual/archivematica/blob/stable/1.7.x/src/MCPClient/install/README.md
+.. _`MCPServer install README`: https://github.com/artefactual/archivematica/blob/stable/1.7.x/src/MCPServer/install/README.md
+
 ```
 
 ### Indexes
