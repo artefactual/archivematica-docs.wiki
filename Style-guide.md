@@ -156,7 +156,7 @@ place to store packages for multiple operating systems. Packages for both Ubuntu
 14.04 and 16.04 are available.
 ```
 
-Code blocks are an exception to this rule. A line of code can extend beyond 80 characters since reStructuredText will not understand a mid-line break.
+Code blocks are an exception to this rule. A line of code can extend beyond 80 characters since reStructuredText will not be able to parse a mid-line break.
 
 ```
    .. code:: bash
@@ -168,7 +168,7 @@ Code blocks are an exception to this rule. A line of code can extend beyond 80 c
 
 #### Back to the top
 
-All pages should have a _Back to the top_ link at the bottom of the page, which refers to the page anchor. The link should be above the hyperlink targets.
+All pages should have a _Back to the top_ link at the bottom of the page, which refers to the page anchor.
 
 ```
 :ref:`Back to the top <my-great-page>`
@@ -187,12 +187,12 @@ Here is a link to the `Archivematica documentation <https://www.archivematica.or
 Instead, style hyperlinks as a target, like so:
 
 ```
-Here is a link to the `Archivematica documentation`_. For the full list, see the
-`Dashboard install README`_, the `MCPClient install README`_, and the `MCPServer
-install README`_.
+Here is a link to the `Archivematica documentation`_. You can also see
+documentation about the `Dashboard install README`_, the `MCPClient install
+README`_, and the `MCPServer install README`_.
 ```
 
-At the very bottom of the page, create a list of external links. This list does not need to adhere to the 80-character limit.
+At the very bottom of the page, create a list of external links. This list should be below the _Back to the top_ link. This list does not need to adhere to the 80-character limit.
 
 ```
 .. _`Archivematica documentation`: https://www.archivematica.org/en/docs/archivematica-1.7/
