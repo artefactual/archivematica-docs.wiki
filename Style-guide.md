@@ -100,11 +100,11 @@ an anchor as we aren't going to link to it from anywhere else.
 
 reStructuredText allows you to use any non-alpha-numeric character for the underline adornment; however, pages must be internally consistent. The Archivematica documentation has not been particularly consistent across pages with the characters used for adornment, but going forward we will try to use the following:
 
-* Title: ===
-* First level: ---
-* Second level: ^^^
-* Third level: +++
-* Fourth level: ###
+* Title: === (overlined AND underlined)
+* First-level heading: ---
+* Second-level heading: ^^^
+* Third-level heading: +++
+* Fourth-level heading level: ###
 
 #### Table of contents
 
