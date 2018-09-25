@@ -231,4 +231,6 @@ After reviewing a non-Artefactual user's pull request, it can be merged by follo
 * The numbers and letters at the end represent the unique alphanumeric hash of the commit. The first seven numbers are usually unique enough, but you can also grab the full hash by copying it from **Commit* tab of the PR.
 * Note: if there are multiple commits, cherry-pick each commit into the branch, starting with the earliest. Then squash the commits following the [Squash your commits](#squash-your-commits) instructions above.
 
-4. Push to the remote branch: `git push`
+4. Push to the remote branch: `git push`. In the GitHub UI, you should see a message stating that you merged the commit with the community contributor.
+
+5. Close the PR manually with a note to the original
