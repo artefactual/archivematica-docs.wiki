@@ -233,4 +233,4 @@ After reviewing a non-Artefactual user's pull request, it can be merged by follo
 
 4. Push to the remote branch: `git push`. In the GitHub UI, you should see a message stating that you merged the commit with the community contributor.
 
-5. Close the PR manually with a note to the original
+5. Close the PR manually with a note on the PR thanking the contributor for their changes.
