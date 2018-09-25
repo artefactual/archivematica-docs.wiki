@@ -15,6 +15,8 @@ The workflow for Artefactual staff is similar to that of any other user, with so
 
 * [Merge a community PR](#merge-a-community-pr)
 
+* [Cherry-picking commits from another branch](#cherry-picking-commits)
+
 # Resources
 
 Before contributing to the documentation, please read the following pages:
@@ -234,3 +236,5 @@ After reviewing a non-Artefactual user's pull request, it can be merged by follo
 4. Push to the remote branch: `git push`. In the GitHub UI, you should see a message stating that you merged the commit with the community contributor.
 
 5. Close the PR manually with a note on the PR thanking the contributor for their changes.
+
+# Cherry-picking commits
