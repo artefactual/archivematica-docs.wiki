@@ -229,5 +229,6 @@ After reviewing a non-Artefactual user's pull request, it can be merged by follo
 
 3. Cherry-pick the commit: `git cherry-pick 5ba3d7b`
 * The numbers and letters at the end represent the unique alphanumeric hash of the commit. The first seven numbers are usually unique enough, but you can also grab the full hash by copying it from **Commit* tab of the PR.
+* Note: if there are multiple commits, cherry-pick each commit into the branch, starting with the earliest. Then squash the commits following the [Squash your commits](#squash-your-commits) instructions above.
 
 4. Push to the remote branch: `git push`
