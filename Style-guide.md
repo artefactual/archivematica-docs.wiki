@@ -223,26 +223,20 @@ The Archivematica documentation is the place where users learn to use the softwa
 
 ### Golden rules
 
-From the [GNOME Documentation Style Guide V1.6, section 1.2](https://developer.gnome.org/gdp-style-guide/2.32/gdp-style-guide.html#fundamentals-2).
+Adapted from the [GNOME Documentation Style Guide V1.6, section 1.2](https://developer.gnome.org/gdp-style-guide/2.32/gdp-style-guide.html#fundamentals-2).
 
 **Golden rule 1**
 * Limit each sentence to less than 25 words.
-* Limit each procedure step to 23 words.
 
 **Golden rule 2**
-* Limit each paragraph to one topic.
-* Limit each sentence to one idea.
-* Limit each procedure step to one action.
+* Limit each paragraph to one topic; limit each sentence to one idea; limit each procedure step to one action.
 
 **Golden rule 3**
 * Use explicit examples to demonstrate how the software works. Provide instructions rather than descriptions.
 
-**Golden rule 4**
-* Write in a neutral tone. Avoid colloquial language, humour, cultural references, and personal opinion. Keep your writing technical.
-
 ### Tone
 
-* Write accessibly in clear, simple sentences intended for a global audience.
+* Write accessibly in clear, simple sentences intended for a global audience. Avoid colloquial language, humour, cultural references, and personal opinion. Keep your writing technical.
 * Write from a second-person point of view. Use "you" and "your", not "my", "our", or "their".
 * Avoid jargon and acronyms, if you can. Spell out acronyms at least once per page.
 * Be consistent. Use the same consistently-formatted word or phrase for a concept throughout the documentation.
