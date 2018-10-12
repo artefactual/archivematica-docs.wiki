@@ -7,7 +7,7 @@
     * [Indexes](#indexes)
     * [Images](#images)
 1.  [Audience](#2-audience)
-1.  [Writing style](#3-documentation-style)
+1.  [Writing style](#3-writing-style)
 1.  [Commit messages](#4-commit-messages)
 1.  [Sources](#sources)
 
