@@ -271,6 +271,12 @@ Adapted from the [GNOME Documentation Style Guide V1.6, section 1.2](https://dev
 * Use gentler admonitions (such as IMPORTANT or NOTE) sparingly.
 * Aim for no more than one admonition per section to reduce visual clutter.
 
+### Local style
+
+* MCPClient instead of MCP Client
+* MCPServer instead of MCP Server
+* Micro-service instead of microservice
+
 ## 4. Commit messages
 
 Commits have two descriptive components: the summary and the message. The summary should be the first 50 characters. Because the summary is a title it should not have a full-stop at the end of its line. A blank line is then left between that and the message which will consist of lines of up to 72 characters. Here is a model of a commit message:
