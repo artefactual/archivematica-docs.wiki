@@ -275,7 +275,7 @@ Adapted from the [GNOME Documentation Style Guide V1.6, section 1.2](https://dev
 
 * MCPClient instead of MCP Client
 * MCPServer instead of MCP Server
-* Micro-service instead of microservice
+* Microservice instead of micro-service
 
 ## 4. Commit messages
 
