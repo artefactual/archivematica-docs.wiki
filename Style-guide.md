@@ -199,7 +199,7 @@ At the very bottom of the page, create a list of external links. This list shoul
 .. _`Sphynx documentation generator`: http://www.sphinx-doc.org/en/master/index.html
 ```
 
-### Internal Links
+#### Internal Links
 
 To create a hyperlink to another section of the Archivematica documentation, use a [reference label](http://www.sphinx-doc.org/en/master/usage/restructuredtext/roles.html#ref-role) like this: 
 
