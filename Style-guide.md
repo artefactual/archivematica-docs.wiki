@@ -175,32 +175,42 @@ All pages should have a _Back to the top_ link at the bottom of the page, which 
 :ref:`Back to the top <my-great-page>`
 ```
 
-#### Links
+#### External Links
 
-In the Archivematica documentation we are slowly converting all links to use hyperlink targets, rather than embedded inline hyperlinks. This helps text blocks adhere to the 80-character limit.
+In the Archivematica documentation we are slowly converting all external links to use hyperlink targets, rather than embedded inline hyperlinks. This helps text blocks adhere to the 80-character limit.
 
 Inline hyperlinks look like this:
 
 ```
-Here is a link to the `Archivematica documentation <https://www.archivematica.org/en/docs/archivematica-1.7/>`_
+Here is a link to a `reStructuredText Primer <http://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html`_
 ```
 
 Instead, style hyperlinks as a target, like so:
 
 ```
-Here is a link to the `Archivematica documentation`_. You can also see
-documentation about the `Dashboard install README`_, the `MCPClient install
-README`_, and the `MCPServer install README`_.
+Here is a link to the `reStructuredText Primer`_. You can also refer to
+documentation about the `Sphynx documentation generator`_. 
 ```
 
 At the very bottom of the page, create a list of external links. This list should be below the _Back to the top_ link. This list does not need to adhere to the 80-character limit.
 
 ```
-.. _`Archivematica documentation`: https://www.archivematica.org/en/docs/archivematica-1.7/
-.. _`Dashboard install README`: https://github.com/artefactual/archivematica/blob/stable/1.7.x/src/dashboard/install/README.md
-.. _`MCPClient install README`: https://github.com/artefactual/archivematica/blob/stable/1.7.x/src/MCPClient/install/README.md
-.. _`MCPServer install README`: https://github.com/artefactual/archivematica/blob/stable/1.7.x/src/MCPServer/install/README.md
+.. _`reStructuredText Primer`: http://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html
+.. _`Sphynx documentation generator`: http://www.sphinx-doc.org/en/master/index.html
+```
 
+### Internal Links
+
+To create a hyperlink to another section of the Archivematica documentation, use a [reference label](http://www.sphinx-doc.org/en/master/usage/restructuredtext/roles.html#ref-role) like this: 
+
+```
+:ref:`Processing configuration <dashboard-processing>`
+````
+In the example above, `dashboard-processing` is an anchor defined in another page from the same documentation repo. When linking to a page in another Archivematica documentation repo, precede the anchor with either `archivematica:` or `storageservice`. For example
+
+```
+:ref:`Administrators Manual <storageservice:administrators>` links to Storage Service documentation
+:ref:`Appraisal <archivematica:appraisal>` links to Archivematica documentation
 ```
 
 ### Indexes
