@@ -154,8 +154,8 @@ The instructions below use 1.7 for the main branch; replace 1.7 with whatever br
 1. From the terminal, check out the main branch: `git checkout 1.7`
 2. Pull down the changes into the main branch: `git pull --rebase`
 3. Now check out your local branch again: `git checkout dev/issue-85-add-readme`
-4. Rebase your local branch to pull : `git rebase 1.7`
-5. Push your changes to the remote branch: `git push -f`
+4. Rebase your local branch to pull in new changes: `git rebase 1.7`. You might have conflicts at this point! How you deal with them will depend on your setup. If you are using Atom.io as your text editor, opening the affected pages will give you a graphical interface to resolve conflicts.
+5. Once the conflicts are all resolves, push your changes to the remote branch: `git push -f`
 
 ## Squash your commits
 
