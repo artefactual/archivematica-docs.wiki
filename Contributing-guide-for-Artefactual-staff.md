@@ -131,7 +131,7 @@ Major changes are things like documenting a new feature, adding or reorganizing 
 
 9. Merge your pull request:
 * **Do not use the merge button in the interface!** Currently, this has to be done from the command line.
-* Check out the branch that you are merging the commits into (i.e. 1.7)
+* Check out the branch that you are merging the commits into (i.e. `git checkout 1.8`)
 * Merge the commits using `git merge --ff-only dev/whatever`. `--ff-only` ensures that the commits are merged one after another, not on top of each other.
 * `git log` shows the commit log so that you can be sure that you're merged the right stuff .
 * `git push` pushes the changes to the remote branch.
