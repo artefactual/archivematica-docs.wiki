@@ -133,7 +133,7 @@ Major changes are things like documenting a new feature, adding or reorganizing 
 * **Do not use the merge button in the interface!** Currently, this has to be done from the command line.
 * Check out the branch that you are merging the commits into (i.e. `git checkout 1.8`)
 * Merge the commits using `git merge --ff-only dev/whatever`. `--ff-only` ensures that the commits are merged one after another, not on top of each other.
-* `git log` shows the commit log so that you can be sure that you're merged the right stuff .
+* `git log -1` shows the last commit so that you can be sure that you're merging the right stuff. If your merge contains more than one commit, you may want to change the integer in the command to see all your commits, i.e. `git log -3`.
 * `git push` pushes the changes to the remote branch.
 * The PR should now have the status of merged in the UI (it’s purple!).
 
