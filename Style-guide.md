@@ -6,6 +6,8 @@
     * [Pages](#pages)
     * [Indexes](#indexes)
     * [Images](#images)
+    * [Tables](#tables) 
+
 1.  [Audience](#2-audience)
 1.  [Writing style](#3-writing-style)
 1.  [Commit messages](#4-commit-messages)
@@ -220,6 +222,10 @@ TODO
 ### Images
 
 Images should be saved in an /images directory within the appropriate chapter. For example, in the [_transfer_](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual/transfer) chapter, there is an [images](https://github.com/artefactual/archivematica-docs/tree/1.7/user-manual/transfer/images) subdirectory that contains all images referenced in the pages in this chapter.
+
+### Tables
+
+Tables can be useful for organizing complex information. Add basic tables manually in the documentation with the `.. list-table::` directive or reference an externally created table. After creating a table in a program like Excel, save the table as a CSV file in a /csv directory within the appropriate chapter. Then reference the CSV file using the `.. csv-table::` directive in your reStructured Text file where you want to insert the table.
 
 ## 2. Audience
 
