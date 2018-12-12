@@ -67,7 +67,7 @@ If you would like to make the change by editing your local copy of the documenta
 3. Run `git pull --rebase` to ensure that you have the most recent version of the documentation code.
 4. Change the RST files as needed.
 5. `git add -A` will add all of the changed files, or you can choose a specific file by using `git add /path/to/file.rst`
-6. Add a short commit message (50 characters or fewer) with `git commit -m “My message here.”`
+6. Add a short [commit message](https://github.com/artefactual/archivematica-docs/wiki/Style-guide#3-commit-messages) (50 characters or fewer) with `git commit -m “My message here.”`
 7. Push the changes directly to the repository with `git push`
 
 Changes should appear on the documentation website within a few hours.
@@ -105,7 +105,7 @@ If you are making a major change, we strongly recommend editing a local copy of 
 5. Create a commit:
 * `git status -s` shows which files have been changed.
 * `git add -A` will pick up all of the changed files, or you can choose a specific file by using `git add path/to/file.rst`
-* There are two ways to add a commit message:
+* There are two ways to add a [commit message](https://github.com/artefactual/archivematica-docs/wiki/Style-guide#3-commit-messages):
   * For a short message (50 characters or fewer), use the -m flag followed by your message in parentheses - `git commit -m "This is my commit message"`
   * For a longer message, entering `git commit` will take you to an editor where you can add more information, including multi-line and formatted text. Save your changes and exit the editor.
     * In GNU nano: enter your commit message, then `ctrl+o`, `enter`, `ctrl+x`
