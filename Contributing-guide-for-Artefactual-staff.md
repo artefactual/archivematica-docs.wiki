@@ -1,6 +1,6 @@
 The workflow for Artefactual staff is similar to that of any other user, with some additional permissions granted. Make sure you do these two things first:
 
-1. Talk to an Artefactual sysadmin to get read-write permission for the archivematica-docs repo
+1. Talk to an Artefactual sysadmin to get read-write permission for the archivematica-docs and archivematica-storage-service-docs repo
 2. Ask someone to invite you to become a member of the [Artefactual GitHub organization](https://github.com/orgs/artefactual/people)
 
 Once you have done those two things, you are ready to start editing the documentation!
