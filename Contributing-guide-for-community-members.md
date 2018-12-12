@@ -23,7 +23,7 @@ To create an issue:
 
 An example of a well-described issue is [issue #267](https://github.com/archivematica/Issues/issues/267).
 
-# Create a PR
+# Create a pull request
 
 All community members are welcome to propose changes to the Archivematica documentation by creating a pull request in GitHub. Artefactual staff will review your changes for content and style and may require changes before it can be merged into the documentation code.
 
