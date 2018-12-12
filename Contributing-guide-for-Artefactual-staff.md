@@ -58,7 +58,7 @@ Alternately, you can make your changes from within the GitHub user interface. Th
 
 Minor changes fix things like typos, formatting, or clarity. Generally speaking, there's no need for someone else to review these changes, and it's not necessary to create an accompanying Github issue.
 
-You can make minor changes through the GitHub UI or by editing locally. To make a minor change through the GitHub UI, follow the steps in the [Contributing guide for community members > Make a PR](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#create-a-pr)
+You can make minor changes through the GitHub UI or by editing locally. To make a minor change through the GitHub UI, follow the steps in the [Contributing guide for community members > Create a PR](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#create-a-pr).
 
 If you would like to make the change by editing your local copy of the documentation, follow the steps below:
 
