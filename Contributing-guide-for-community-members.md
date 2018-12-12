@@ -39,3 +39,5 @@ All community members are welcome to propose changes to the Archivematica docume
    * Head fork: your-username/archivematica-docs
    * Compare: The branch place you made your edits. Often this is given a default name like *patch-1*.
 7. Click on **Create pull request** to submit your changes.
+
+If you are more familiar with GitHub, of course feel free to edit the .rst files however you choose!
