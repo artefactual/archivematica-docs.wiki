@@ -7,6 +7,8 @@ The Archivematica documentation lives in two repositories:
 
 # Table of contents
 
+* [Resources](#resources)
+
 * [Create an issue](#create-an-issue) - create an issue that describes a problem in the documentation so that you or someone else can fix it later.
 
 * [Set up your edit environment](#set-up-your-edit-environment) - get access to the documentation so that you can make changes.
