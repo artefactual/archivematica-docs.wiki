@@ -1,5 +1,12 @@
 The workflow for Artefactual staff is similar to that of any other user, with some additional permissions granted. You will need to **talk to an Artefactual sysadmin to get read-write permission for the archivematica-docs repo**. You'll also need to be a member of the [Artefactual GitHub organization](https://github.com/orgs/artefactual/people). Once you have done those two things, you are ready to start editing the documentation!
 
+The Archivematica documentation lives in two repositories:
+
+* https://github.com/artefactual/archivematica-docs
+* https://github.com/artefactual/archivematica-storage-service-docs
+
+# Table of contents
+
 * [Create an issue](#create-an-issue) - create an issue that describes a problem in the documentation so that you or someone else can fix it later.
 
 * [Set up your edit environment](#set-up-your-edit-environment) - get access to the documentation so that you can make changes.
@@ -42,24 +49,27 @@ An example of a good issue from the Archivematica Issues repository is [issue #2
 
 # Set up your edit environment
 
-Artefactual staff generally edit the documentation locally using a text editor on our computers, so that we can use Sphinx's HTML document generator to inspect the results and look for errors. See [local environment](#local-environment) for more information
+Artefactual staff generally edit the documentation locally using a text editor on our computers, so that we can use Sphinx's HTML document generator to inspect the results and look for errors. This is ideal for big changes to the docs, but has more overhead to set up. See [local environment](#local-environment) for more information.
 
-Alternately, you can make all changes from the GitHub user interface. See [use GitHub](#use-github) for more information.
+Alternately, you can make your changes from within the GitHub user interface. This is more user-friendly and easier to set up, and is perfect for small changes. See [use GitHub](#use-github) for more information.
 
 ## Local environment
 
-You must first install Sphinx and clone the documentation repository:
-
-1. Install [pip](https://pip.pypa.io/en/stable/installing/): `sudo apt-get install python-pip`
+1. In your terminal, install [pip](https://pip.pypa.io/en/stable/installing/): `sudo apt-get install python-pip`
 
 2. Install [Sphinx](http://www.sphinx-doc.org/en/stable/install.html): `sudo pip install -U Sphinx`
 
-3. Locate the clone link by going to the main page of the repository, clicking on **Clone or download**, and copying the URL. Ensure that you are cloning with SSH, not HTTPS. In this case, the SSH URL is `git@github.com:artefactual/archivematica-docs.git`
-   * **You must amend this URL** to point to gitolite rather than GitHub. Ask another analyst for more information.
+3. Locate the clone link by going to the URL of the repository (i.e. https://github.com/artefactual/archivematica-docs), clicking on **Clone or download**, and copying the URL. Ensure that you are cloning with SSH, not HTTPS. In this case, the SSH URL is `git@github.com:artefactual/archivematica-docs.git`
 
-4. Clone the repository: `git clone git@[gitolite-url]:archivematica-docs.git`
+4. Change directories to the location where you want your local copy of the documentation to live (i.e. your Documents directory): `cd ~/Documents`
 
-5. Run `git pull --rebase` to make sure you’re up to date.
+4. Clone the repository to create a local copy of the documentation: `git clone git@[gitolite-url]:archivematica-docs.git`
+
+5. Run `git pull --rebase` to make sure that your local copy of the documentation is properly connected to the remote copy on GitHub.
+
+Once you've completed the above steps, you're ready to start editing the documentation.
+
+Note: `git pull --rebase` ensures that your local copy of the documentation is up to date with changes to the remote copy on GitHub. For example, if another Artefactualite makes a change, you want to make sure that their changes are represented in your version of the docs. Run `git pull --rebase` regularly!
 
 ## Use GitHub
 
