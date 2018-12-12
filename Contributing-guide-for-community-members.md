@@ -11,6 +11,8 @@ These resources might also be helpful:
 
 If you notice a problem in the documentation, start by filing an issue in the code repository with as much detail about the issue as possible.
 
+Note that you can file an issue without fixing it! We really appreciate it when you bring issues to our attention and will try to fix them as soon as we can.
+
 Give your issue a descriptive title. If your issue describes an error in the documentation, start the title with the word "Problem", followed by a semicolon and a space. For example, [issue 66](https://github.com/artefactual/archivematica-docs/issues/66) is titled "Problem: docs do not indicate new silent AIP compression behaviour", indicating that there is an issue in the documentation that needs to be solved. This convention is subjective; general suggestions for improvements to the documentations can omit the "Problem" prefix.
 
 To create an issue:
