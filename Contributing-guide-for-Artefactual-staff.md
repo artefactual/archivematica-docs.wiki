@@ -19,6 +19,7 @@ The Archivematica documentation lives in two repositories:
 * [Make a major change](#make-a-major-change)
   * [Rebase your branch](#rebase-your-branch)
   * [Squash your commits](#squash-your-commits)
+  * [Check for errors with Sphinx](check-for-errors-with-sphinx)
 * [Review a pull request](#review-a-pull-request)
 * [Merge a community PR](#merge-a-community-pr)
 
@@ -195,7 +196,7 @@ This is optional. Proceed with caution!
 
 7. Now merge your local branch into the main branch as usual, following step 9 in the major changes section above.
 
-## Checking for errors with Sphinx
+## Check for errors with Sphinx
 
 [Sphinx](http://www.sphinx-doc.org/en/stable/) is a documentation generation tool. It builds documentation much like how modern software is built and so it has the ability to spot issues with the way pages have been written, for example, detecting orphaned references to other pages. 
 
@@ -265,6 +266,11 @@ Running `$ make html` will compile the documentation and output a log:
 If there are any errors, they will be reported in the log. The default state is no errors. All errors must be addressed before the PR can be merged.
 
 The output  will be accessible from the `_build/html` folder. You can use these HTML files to view your changes in a web browser. 
+
+Two commands of significance to the user are:
+
+* `$ make clean html` will clear the `_build/html` folder which guarantees your documentation changes show up immediately on browser refresh. This can be useful if you do not see your changes after editing a page.
+* `$ make dummy` will perform all the Sphinx checks without building and outputting the HTML. This can be useful for testing your work as you go before outputting the HTML to look at in more detail. 
 
 # Review a pull request
 
