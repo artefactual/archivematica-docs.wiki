@@ -19,7 +19,7 @@ The Archivematica documentation lives in two repositories:
 * [Make a major change](#make-a-major-change)
   * [Rebase your branch](#rebase-your-branch)
   * [Squash your commits](#squash-your-commits)
-  * [Check for errors with Sphinx](check-for-errors-with-sphinx)
+  * [Check for errors with Sphinx](#check-for-errors-with-sphinx)
 * [Review a pull request](#review-a-pull-request)
 * [Merge a community PR](#merge-a-community-pr)
 
