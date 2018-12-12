@@ -8,20 +8,13 @@ The Archivematica documentation lives in two repositories:
 # Table of contents
 
 * [Resources](#resources)
-
-* [Create an issue](#create-an-issue) - create an issue that describes a problem in the documentation so that you or someone else can fix it later.
-
-* [Set up your edit environment](#set-up-your-edit-environment) - get access to the documentation so that you can make changes.
-
-* [Make a minor change](#make-a-minor-change) - fix a typo, formatting issue, or other small change directly without going through the PR and review process.
-
-* [Make a major change](#make-a-major-change) - create an issue that describes a problem in the documentation, make the necessary changes in a branch, submit a pull request for review, and then merge your change into the main repository.
-
+* [Create an issue](#create-an-issue)
+* [Set up your edit environment](#set-up-your-edit-environment)
+* [Make a minor change](#make-a-minor-change)
+* [Make a major change](#make-a-major-change)
   * [Rebase your branch](#rebase-your-branch)
   * [Squash your commits](#squash-your-commits)
-
-* [Review a pull request](#review-a-pull-request) - look at someone else's proposed changes and provide feedback.
-
+* [Review a pull request](#review-a-pull-request)
 * [Merge a community PR](#merge-a-community-pr)
 
 # Resources
