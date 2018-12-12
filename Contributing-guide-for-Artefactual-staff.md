@@ -1,4 +1,4 @@
-The workflow for Artefactual staff is similar to that of any other user, with some additional permissions granted. You will need to **talk to an Artefactual sysadmin to get read-write permission for the archivematica-docs repo and the gitolite server**. Once you have done that, you are ready to start editing the documentation!
+The workflow for Artefactual staff is similar to that of any other user, with some additional permissions granted. You will need to **talk to an Artefactual sysadmin to get read-write permission for the archivematica-docs repo**. You'll also need to be a member of the [Artefactual GitHub organization](https://github.com/orgs/artefactual/people). Once you have done those two things, you are ready to start editing the documentation!
 
 * [Create an issue](#create-an-issue) - create an issue that describes a problem in the documentation so that you or someone else can fix it later.
 
@@ -28,22 +28,17 @@ You may also find these pages helpful:
 
 # Create an issue
 
-If you notice a problem in the documentation, start by filing an issue in the code repository with as much detail about the issue as possible.
-
-Give your issue a descriptive title. If your issue describes an error in the documentation, start the title with the word "Problem", followed by a semicolon and a space. For example, [issue 66](https://github.com/artefactual/archivematica-docs/issues/66) is titled "Problem: docs do not indicate new silent AIP compression behaviour", indicating that there is an issue in the documentation that needs to be solved. This convention is subjective; general suggestions for improvements to the documentations can omit the "Problem" prefix.
-
-The body of the issue should mention, at a minimum:
-
-* The page (and section, if possible) where the problem occurs.
-* The version of the documentation you are consulting.
-* A proposed solution.
-
-A good example from the archivematica-docs repository is [issue #57](https://github.com/artefactual/archivematica-docs/issues/57).
+If you notice a problem in the documentation, start by filing an issue in the [Archivematica Issues repository](https://github.com/archivematica/Issues/issues) with as much detail about the issue as possible.
 
 To create an issue:
 
 1. Go to the [Archivematica Issues repository](https://github.com/archivematica/Issues).
-2. Click **New issue**.
+2. Click **New issue** and select the *Documentation report template*.
+3. Give your issue a descriptive title. If your issue describes an error in the documentation, start the title with the word "Problem", followed by a semicolon and a space. For example, [issue 66](https://github.com/artefactual/archivematica-docs/issues/66) is titled "Problem: docs do not indicate new silent AIP compression behaviour", indicating that there is an issue in the documentation that needs to be solved. This convention is subjective; general suggestions for improvements to the documentations can omit the "Problem" prefix.
+4. Fill out the body of the issue as per the issue template.
+5. Label your issue with the `Type: Documentation` label.
+
+An example of a good issue from the Archivematica Issues repository is [issue #267](https://github.com/archivematica/Issues/issues/267).
 
 # Set up a local edit environment
 
