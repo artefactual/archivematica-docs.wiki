@@ -49,31 +49,9 @@ An example of a good issue from the Archivematica Issues repository is [issue #2
 
 # Set up your edit environment
 
-Artefactual staff generally edit the documentation locally using a text editor on our computers, so that we can use Sphinx's HTML document generator to inspect the results and look for errors. This is ideal for big changes to the docs, but has more overhead to set up. See [local environment](#local-environment) for more information.
+Artefactual staff generally edit the documentation locally using a text editor on our computers, so that we can use Sphinx's HTML document generator to inspect the results and look for errors. This is ideal for big changes to the docs, but has more overhead to set up. See [editing locally](https://github.com/artefactual/archivematica-docs/wiki/Technical-details#editing-locally) for more information.
 
-Alternately, you can make your changes from within the GitHub user interface. This is more user-friendly and easier to set up, and is perfect for small changes. See [use GitHub](#use-github) for more information.
-
-## Local environment
-
-1. In your terminal, install [pip](https://pip.pypa.io/en/stable/installing/): `sudo apt-get install python-pip`
-
-2. Install [Sphinx](http://www.sphinx-doc.org/en/stable/install.html): `sudo pip install -U Sphinx`
-
-3. Locate the clone link by going to the URL of the repository (i.e. https://github.com/artefactual/archivematica-docs), clicking on **Clone or download**, and copying the URL. Ensure that you are cloning with SSH, not HTTPS. In this case, the SSH URL is `git@github.com:artefactual/archivematica-docs.git`
-
-4. Change directories to the location where you want your local copy of the documentation to live (i.e. your Documents directory): `cd ~/Documents`
-
-4. Clone the repository to create a local copy of the documentation: `git clone git@[gitolite-url]:archivematica-docs.git`
-
-5. Run `git pull --rebase` to make sure that your local copy of the documentation is properly connected to the remote copy on GitHub.
-
-Once you've completed the above steps, you're ready to start editing the documentation.
-
-Note: `git pull --rebase` ensures that your local copy of the documentation is up to date with changes to the remote copy on GitHub. For example, if another Artefactualite makes a change, you want to make sure that their changes are represented in your version of the docs. Run `git pull --rebase` regularly!
-
-## Use GitHub
-
-
+Alternately, you can make your changes from within the GitHub user interface. This is more user-friendly and easier to set up, and is perfect for small changes. See [editing on GitHub](https://github.com/artefactual/archivematica-docs/wiki/Technical-details#editing-on-github) for more information.
 
 # Make a minor change
 
