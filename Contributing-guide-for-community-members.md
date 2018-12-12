@@ -2,20 +2,12 @@ Before contributing to the documentation, please read the following pages:
 * [Technical details about the Archivematica documentation](https://github.com/artefactual/archivematica-docs/wiki/Technical-details)
 * [Style guide](https://github.com/artefactual/archivematica-docs/wiki/Style-guide)
 
-There are two ways to contribute to the Archivematica documentation:
-
-1. **Create an issue** - you notice a problem in the documentation and create an issue that describes it so that someone else can fix it.
-
-2. **Create a pull request** - you notice a problem in the documentation, create an issue that describes it, make the necessary changes in a branch or fork of the documentation, and submit a pull request for review.
-
-Below are general instructions on how to contribute to the documentation.
-
-## General resources
+These resources might also be helpful: 
 
 * [reStructuredText Primer](http://www.sphinx-doc.org/en/stable/rest.html)
 * [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
-## Create an issue
+# Create an issue
 
 If you notice a problem in the documentation, start by filing an issue in the code repository with as much detail about the issue as possible.
 
@@ -31,10 +23,11 @@ A good example from the archivematica-docs repository is [issue #57](https://git
 
 To create an issue:
 
-1. Go to the [issues page](https://github.com/artefactual/archivematica-docs/issues) of the archivematica-docs repository.
-2. Click **New issue**
+1. Go to the [Archivematica Issues repository](https://github.com/archivematica/Issues/issues).
+2. Click **New issue** and select *Documentation report template*.
+3. Fill in the fields in the template.
 
-## Create a PR
+# Create a PR
 
 All community members are welcome to propose changes to the Archivematica documentation by creating a pull request in GitHub. Artefactual staff will review your changes for content and style and may require changes before it can be merged into the documentation code.
 
