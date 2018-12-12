@@ -49,7 +49,7 @@ An example of a good issue from the Archivematica Issues repository is [issue #2
 
 # Set up your edit environment
 
-Artefactual staff generally edit the documentation locally using a text editor on our computers, so that we can use Sphinx's HTML document generator to inspect the results and look for errors. This is ideal for big changes to the docs, but has more overhead to set up. See [editing locally](https://github.com/artefactual/archivematica-docs/wiki/Technical-details#editing-locally) for more information.
+Artefactual staff generally edit the documentation locally using a text editor so that we can use Sphinx's HTML document generator to inspect the results and look for errors. This is ideal for big changes to the docs, but has more overhead to set up. See [editing locally](https://github.com/artefactual/archivematica-docs/wiki/Technical-details#editing-locally) for more information.
 
 Alternately, you can make your changes from within the GitHub user interface. This is more user-friendly and easier to set up, and is perfect for small changes. See [editing on GitHub](https://github.com/artefactual/archivematica-docs/wiki/Technical-details#editing-on-github) for more information.
 
