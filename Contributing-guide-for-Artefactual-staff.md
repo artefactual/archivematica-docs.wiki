@@ -2,7 +2,7 @@ The workflow for Artefactual staff is similar to that of any other user, with so
 
 * [Create an issue](#create-an-issue) - create an issue that describes a problem in the documentation so that you or someone else can fix it later.
 
-* [Set up a local edit environment](#set-up-a-local-edit-environment) - get access to the documentation so that you can make changes.
+* [Set up your edit environment](#set-up-your-edit-environment) - get access to the documentation so that you can make changes.
 
 * [Make a minor change](#make-a-minor-change) - fix a typo, formatting issue, or other small change directly without going through the PR and review process.
 
@@ -40,11 +40,13 @@ To create an issue:
 
 An example of a good issue from the Archivematica Issues repository is [issue #267](https://github.com/archivematica/Issues/issues/267).
 
-# Set up a local edit environment
+# Set up your edit environment
 
-Artefactual staff generally edit the documentation locally using a text editor on your computer, due to the configuration of our repositories - we use an intermediary server called gitolite to back up all Artefactual and Archivematica repositories, so branch management is a little more complicated than a regular GitHub process.
+Artefactual staff generally edit the documentation locally using a text editor on our computers, so that we can use Sphinx's HTML document generator to inspect the results and look for errors. See [local environment](#local-environment) for more information
 
-This is also recommended so that you can use Sphinx's HTML document generator to inspect the results and look for errors.
+Alternately, you can make all changes from the GitHub user interface. See [use GitHub](#use-github) for more information.
+
+## Local environment
 
 You must first install Sphinx and clone the documentation repository:
 
@@ -58,6 +60,8 @@ You must first install Sphinx and clone the documentation repository:
 4. Clone the repository: `git clone git@[gitolite-url]:archivematica-docs.git`
 
 5. Run `git pull --rebase` to make sure you’re up to date.
+
+## Use GitHub
 
 
 
