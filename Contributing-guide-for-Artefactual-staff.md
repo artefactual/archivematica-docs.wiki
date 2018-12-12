@@ -58,7 +58,7 @@ Alternately, you can make your changes from within the GitHub user interface. Th
 
 Minor changes fix things like typos, formatting, or clarity. Generally speaking, there's no need for someone else to review these changes, and it's not necessary to create an accompanying Github issue.
 
-You can make minor changes through the GitHub UI or by editing locally. To make a minor change through the GitHub UI, follow the steps in the [Contributing guide for community members > Create a PR](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#create-a-pr).
+You can make minor changes through the GitHub UI or by editing locally. To make a minor change through the GitHub UI, follow the steps in [Contributing guide for community members > Create a pull request](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#create-a-pull-request).
 
 If you would like to make the change by editing your local copy of the documentation, follow the steps below:
 
@@ -76,7 +76,7 @@ Changes should appear on the documentation website within a few hours.
 
 Major changes are things like documenting a new feature, adding or reorganizing a page, or substantially changing existing content. The review process ensures that someone else verifies the documentation before it is published. Please make sure to create an issue that you can link to before you start making major changes.
 
-If you are making a major change, we strongly recommend editing a local copy of the documentation so that you can take advantage of Sphinx's HTML generation and error reporting. This reduces the risk that breaking errors will make it into the documentation.
+If you are making a major change, we strongly recommend editing a local copy of the documentation so that you can take advantage of Sphinx's HTML generation and error reporting. This reduces the risk that breaking errors will make it into the documentation. However, if you prefer to use the GitHub UI, you can follow the steps in [Contributing guide for community members > Create a pull request](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#create-a-pull-request).
 
 ## Terminology
 
