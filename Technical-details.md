@@ -22,4 +22,4 @@ You must first install Sphinx and clone the documentation repository:
 
 For more information on using the GitHub UI to propose changes, see the Sphinx section of the [Contributing guide for community members](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members#using-sphinx-on-your-local-computer).
 
-Artefactual staff should edit documentation locally and push changes through gitolite. See the [Contributing guide for Artefactual staff](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-Artefactual-staff) for more information.
+Artefactual staff should edit documentation locally and push changes through github. See the [Contributing guide for Artefactual staff](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-Artefactual-staff) for more information.
