@@ -1,6 +1,6 @@
 Before contributing to the documentation, please read the following pages:
 * [Technical details about the Archivematica documentation](https://github.com/artefactual/archivematica-docs/wiki/Technical-details)
-* [Style guide](https://github.com/artefactual/archivematica-docs/wiki/Style-guide)
+* [Style guide](https://github.com/artefactual/archivematica-docs/blob/1.11/style_guide.md)
 
 These resources might also be helpful: 
 
