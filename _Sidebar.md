@@ -1,6 +1,6 @@
 [Home](https://github.com/artefactual/archivematica-docs/wiki)
 * [Contributor's agreement](https://github.com/artefactual/archivematica-docs/wiki/Contributor's-agreement)
 * [Technical details](https://github.com/artefactual/archivematica-docs/wiki/Technical-details)
-* [Style guide](https://github.com/artefactual/archivematica-docs/blob/12da09e3664025169450ac8b913639ff85ebba84/style_guide.md)
+* [Style guide](https://github.com/artefactual/archivematica-docs/blob/1.11/style_guide.md)
 * [Contributing guide for community members](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-community-members)
 * [Contributing guide for Artefactual staff](https://github.com/artefactual/archivematica-docs/wiki/Contributing-guide-for-Artefactual-staff)
