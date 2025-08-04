@@ -121,7 +121,7 @@ If you are making a major change, we strongly recommend editing a local copy of 
 * Click on **Create pull request**.
 
 8. Wait for someone to [review your pull request](#review-a-pull-request).
-* Based on their feedback, you might need to make more changes. Simply make your changes, then repeat steps 4 and 5 above. The new commits will be added to the pull request.
+* Based on their feedback, you might need to make more changes. Simply make your changes, then repeat steps 4 and 6 above. The new commits will be added to the pull request.
 
 9. Merge your pull request:
 * Once the pull request is approved and ready to go, click on **Merge pull request**.
