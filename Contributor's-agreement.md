@@ -1,6 +1,6 @@
 In order for the Archivematica development team to accept any patches or code
 commits, contributors must first sign this
-[Contributor's Agreement](https://drive.google.com/file/d/1WwnVyMV0kLdFRlpwXAi5wvMQS97vc2eI/view?usp=sharing).
+[Contributor's Agreement](https://drive.google.com/file/d/1z7D2pK7ts82qLNcqUDENA8_ETNuaSADR/view?usp=sharing).
 The Archivematica contributor's agreement is based almost verbatim on the
 [Apache Foundation](http://apache.org )'s individual
 [contributor license](http://www.apache.org/licenses/icla.txt).
@@ -21,12 +21,12 @@ This ensures our resources are devoted to making our project the best they can b
 ### How do I send in an agreement?
 
 Please read and sign the
-[contributor agreement](https://drive.google.com/file/d/1WwnVyMV0kLdFRlpwXAi5wvMQS97vc2eI/view?usp=sharing)
+[contributor agreement](https://drive.google.com/file/d/1z7D2pK7ts82qLNcqUDENA8_ETNuaSADR/view?usp=sharing)
 and email it to agreement@artefactual.com.
 
 Alternatively, you may send a printed, signed agreement to:
 
     Artefactual Systems Inc.
-    #1 - 10138 Whalley Blvd.
+    #2 - 10138 Whalley Blvd.
     Surrey BC  V3T 4H4
     Canada
